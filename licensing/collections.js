@@ -1426,6 +1426,71 @@ window.LICENSING_COLLECTIONS = [
         ],
         "original": "chongqing/originals/CHQ-05.jpg",
         "web": "chongqing/web/CHQ-05.jpg"
+      },
+      {
+        "id": "CHQ-06",
+        "title": "CHQ-06: Cable-Stayed Bridge and Skyline",
+        "description": "Steel cables fan diagonally across the frame toward a red-lit bridge deck, with a lit skyline and a vertical light-display tower rising behind.",
+        "w": 1500,
+        "h": 2000,
+        "uses": [
+          "Web",
+          "Social media"
+        ],
+        "original": "chongqing/originals/CHQ-06.jpg",
+        "web": "chongqing/web/CHQ-06.jpg"
+      },
+      {
+        "id": "CHQ-07",
+        "title": "CHQ-07: Bridge Pylon at Night",
+        "description": "A white cable-stayed pylon rises above a red steel bridge deck, with lit Hongya-style terraces glowing below the span.",
+        "w": 1500,
+        "h": 2000,
+        "uses": [
+          "Web",
+          "Social media"
+        ],
+        "original": "chongqing/originals/CHQ-07.jpg",
+        "web": "chongqing/web/CHQ-07.jpg"
+      },
+      {
+        "id": "CHQ-08",
+        "title": "CHQ-08: Angled Glass Pavilion",
+        "description": "A sharply angled glass-and-steel building glows from within, rising above a lower brick block with a lit skyline behind.",
+        "w": 1500,
+        "h": 2000,
+        "uses": [
+          "Web",
+          "Social media"
+        ],
+        "original": "chongqing/originals/CHQ-08.jpg",
+        "web": "chongqing/web/CHQ-08.jpg"
+      },
+      {
+        "id": "CHQ-09",
+        "title": "CHQ-09: Aerial Night Grid",
+        "description": "An aerial view looks down on dense towers and streets, with a red neon storefront glowing at street level.",
+        "w": 1500,
+        "h": 2000,
+        "uses": [
+          "Web",
+          "Social media"
+        ],
+        "original": "chongqing/originals/CHQ-09.jpg",
+        "web": "chongqing/web/CHQ-09.jpg"
+      },
+      {
+        "id": "CHQ-10",
+        "title": "CHQ-10: Traffic Light Trails",
+        "description": "A long exposure captures traffic streaking down a night street, beside a red lattice sculpture and an illuminated hotel facade.",
+        "w": 1500,
+        "h": 2000,
+        "uses": [
+          "Web",
+          "Social media"
+        ],
+        "original": "chongqing/originals/CHQ-10.jpg",
+        "web": "chongqing/web/CHQ-10.jpg"
       }
     ]
   }

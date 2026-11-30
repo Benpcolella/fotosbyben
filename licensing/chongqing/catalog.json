@@ -67,5 +67,72 @@
       1500,
       2000
     ]
+  },
+  {
+    "id": "CHQ-06",
+    "source": "275.jpg",
+    "title": "Cable-Stayed Bridge and Skyline",
+    "description": "Steel cables fan diagonally across the frame toward a red-lit bridge deck, with a lit skyline and a vertical light-display tower rising behind.",
+    "release_notes": [
+      "Visible tower signage and light display: confirm before use"
+    ],
+    "resolution": [
+      1500,
+      2000
+    ]
+  },
+  {
+    "id": "CHQ-07",
+    "source": "276.jpg",
+    "title": "Bridge Pylon at Night",
+    "description": "A white cable-stayed pylon rises above a red steel bridge deck, with lit Hongya-style terraces glowing below the span.",
+    "release_notes": [
+      "Bridge name on signage (Qianximen): confirm before use"
+    ],
+    "resolution": [
+      1500,
+      2000
+    ]
+  },
+  {
+    "id": "CHQ-08",
+    "source": "277.jpg",
+    "title": "Angled Glass Pavilion",
+    "description": "A sharply angled glass-and-steel building glows from within, rising above a lower brick block with a lit skyline behind.",
+    "release_notes": [
+      "Bank signage visible on skyline: confirm before use",
+      "Building name not confirmed"
+    ],
+    "resolution": [
+      1500,
+      2000
+    ]
+  },
+  {
+    "id": "CHQ-09",
+    "source": "278.jpg",
+    "title": "Aerial Night Grid",
+    "description": "An aerial view looks down on dense towers and streets, with a red neon storefront glowing at street level.",
+    "release_notes": [
+      "Neon and hotel signage visible: confirm before use"
+    ],
+    "resolution": [
+      1500,
+      2000
+    ]
+  },
+  {
+    "id": "CHQ-10",
+    "source": "279.jpg",
+    "title": "Traffic Light Trails",
+    "description": "A long exposure captures traffic streaking down a night street, beside a red lattice sculpture and an illuminated hotel facade.",
+    "release_notes": [
+      "Pedestrians visible: confirm release if used prominently",
+      "Hotel signage (China Everbright): confirm before use"
+    ],
+    "resolution": [
+      1500,
+      2000
+    ]
   }
 ]

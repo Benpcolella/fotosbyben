@@ -1363,8 +1363,8 @@ window.LICENSING_COLLECTIONS = [
     "designed": true,
     "photos": [
       {
-        "id": "CHQ-01",
-        "title": "CHQ-01: Liangjiang Skyline and Light Trails",
+        "id": "CKG-01",
+        "title": "CKG-01: Liangjiang Skyline and Light Trails",
         "description": "Stilted riverside terraces glow orange beneath a row of dark towers, with light trails from traffic streaking along the road below.",
         "w": 1500,
         "h": 2000,
@@ -1372,12 +1372,12 @@ window.LICENSING_COLLECTIONS = [
           "Web",
           "Social media"
         ],
-        "original": "chongqing/originals/CHQ-01.jpg",
-        "web": "chongqing/web/CHQ-01.jpg"
+        "original": "chongqing/originals/CKG-01.jpg",
+        "web": "chongqing/web/CKG-01.jpg"
       },
       {
-        "id": "CHQ-02",
-        "title": "CHQ-02: Red Towers Above the Temple",
+        "id": "CKG-02",
+        "title": "CKG-02: Red Towers Above the Temple",
         "description": "Twin red-lit towers rise above the glowing rooftops of a temple, with two visitors at the railing in the foreground.",
         "w": 1500,
         "h": 2000,
@@ -1385,12 +1385,12 @@ window.LICENSING_COLLECTIONS = [
           "Web",
           "Social media"
         ],
-        "original": "chongqing/originals/CHQ-02.jpg",
-        "web": "chongqing/web/CHQ-02.jpg"
+        "original": "chongqing/originals/CKG-02.jpg",
+        "web": "chongqing/web/CKG-02.jpg"
       },
       {
-        "id": "CHQ-03",
-        "title": "CHQ-03: Hongya Cave at Night",
+        "id": "CKG-03",
+        "title": "CKG-03: Hongya Cave at Night",
         "description": "The tiered facade of Hongya Cave glows red and gold at night, with towers and neon signage rising behind.",
         "w": 1125,
         "h": 1500,
@@ -1398,12 +1398,12 @@ window.LICENSING_COLLECTIONS = [
           "Web",
           "Social media"
         ],
-        "original": "chongqing/originals/CHQ-03.jpg",
-        "web": "chongqing/web/CHQ-03.jpg"
+        "original": "chongqing/originals/CKG-03.jpg",
+        "web": "chongqing/web/CKG-03.jpg"
       },
       {
-        "id": "CHQ-04",
-        "title": "CHQ-04: Red Bridge and the Cruise Boat",
+        "id": "CKG-04",
+        "title": "CKG-04: Red Bridge and the Cruise Boat",
         "description": "A red steel truss bridge spans the river at night, its reflection rippling across the water beside a lit cruise boat, with a silhouetted visitor in the foreground.",
         "w": 1500,
         "h": 2000,
@@ -1411,12 +1411,12 @@ window.LICENSING_COLLECTIONS = [
           "Web",
           "Social media"
         ],
-        "original": "chongqing/originals/CHQ-04.jpg",
-        "web": "chongqing/web/CHQ-04.jpg"
+        "original": "chongqing/originals/CKG-04.jpg",
+        "web": "chongqing/web/CKG-04.jpg"
       },
       {
-        "id": "CHQ-05",
-        "title": "CHQ-05: Skybridge Between Towers",
+        "id": "CKG-05",
+        "title": "CKG-05: Skybridge Between Towers",
         "description": "A curved, illuminated skybridge links two towers, framed by dense rows of lit apartment windows.",
         "w": 1500,
         "h": 2000,
@@ -1424,12 +1424,12 @@ window.LICENSING_COLLECTIONS = [
           "Web",
           "Social media"
         ],
-        "original": "chongqing/originals/CHQ-05.jpg",
-        "web": "chongqing/web/CHQ-05.jpg"
+        "original": "chongqing/originals/CKG-05.jpg",
+        "web": "chongqing/web/CKG-05.jpg"
       },
       {
-        "id": "CHQ-06",
-        "title": "CHQ-06: Cable-Stayed Bridge and Skyline",
+        "id": "CKG-06",
+        "title": "CKG-06: Cable-Stayed Bridge and Skyline",
         "description": "Steel cables fan diagonally across the frame toward a red-lit bridge deck, with a lit skyline and a vertical light-display tower rising behind.",
         "w": 1500,
         "h": 2000,
@@ -1437,12 +1437,12 @@ window.LICENSING_COLLECTIONS = [
           "Web",
           "Social media"
         ],
-        "original": "chongqing/originals/CHQ-06.jpg",
-        "web": "chongqing/web/CHQ-06.jpg"
+        "original": "chongqing/originals/CKG-06.jpg",
+        "web": "chongqing/web/CKG-06.jpg"
       },
       {
-        "id": "CHQ-07",
-        "title": "CHQ-07: Bridge Pylon at Night",
+        "id": "CKG-07",
+        "title": "CKG-07: Bridge Pylon at Night",
         "description": "A white cable-stayed pylon rises above a red steel bridge deck, with lit Hongya-style terraces glowing below the span.",
         "w": 1500,
         "h": 2000,
@@ -1450,12 +1450,12 @@ window.LICENSING_COLLECTIONS = [
           "Web",
           "Social media"
         ],
-        "original": "chongqing/originals/CHQ-07.jpg",
-        "web": "chongqing/web/CHQ-07.jpg"
+        "original": "chongqing/originals/CKG-07.jpg",
+        "web": "chongqing/web/CKG-07.jpg"
       },
       {
-        "id": "CHQ-08",
-        "title": "CHQ-08: Angled Glass Pavilion",
+        "id": "CKG-08",
+        "title": "CKG-08: Angled Glass Pavilion",
         "description": "A sharply angled glass-and-steel building glows from within, rising above a lower brick block with a lit skyline behind.",
         "w": 1500,
         "h": 2000,
@@ -1463,12 +1463,12 @@ window.LICENSING_COLLECTIONS = [
           "Web",
           "Social media"
         ],
-        "original": "chongqing/originals/CHQ-08.jpg",
-        "web": "chongqing/web/CHQ-08.jpg"
+        "original": "chongqing/originals/CKG-08.jpg",
+        "web": "chongqing/web/CKG-08.jpg"
       },
       {
-        "id": "CHQ-09",
-        "title": "CHQ-09: Aerial Night Grid",
+        "id": "CKG-09",
+        "title": "CKG-09: Aerial Night Grid",
         "description": "An aerial view looks down on dense towers and streets, with a red neon storefront glowing at street level.",
         "w": 1500,
         "h": 2000,
@@ -1476,12 +1476,12 @@ window.LICENSING_COLLECTIONS = [
           "Web",
           "Social media"
         ],
-        "original": "chongqing/originals/CHQ-09.jpg",
-        "web": "chongqing/web/CHQ-09.jpg"
+        "original": "chongqing/originals/CKG-09.jpg",
+        "web": "chongqing/web/CKG-09.jpg"
       },
       {
-        "id": "CHQ-10",
-        "title": "CHQ-10: Traffic Light Trails",
+        "id": "CKG-10",
+        "title": "CKG-10: Traffic Light Trails",
         "description": "A long exposure captures traffic streaking down a night street, beside a red lattice sculpture and an illuminated hotel facade.",
         "w": 1500,
         "h": 2000,
@@ -1489,12 +1489,12 @@ window.LICENSING_COLLECTIONS = [
           "Web",
           "Social media"
         ],
-        "original": "chongqing/originals/CHQ-10.jpg",
-        "web": "chongqing/web/CHQ-10.jpg"
+        "original": "chongqing/originals/CKG-10.jpg",
+        "web": "chongqing/web/CKG-10.jpg"
       },
       {
-        "id": "CHQ-11",
-        "title": "CHQ-11: Taxi Under Neon Signs",
+        "id": "CKG-11",
+        "title": "CKG-11: Taxi Under Neon Signs",
         "description": "A yellow taxi cuts through the frame beneath towering neon signs, shot with a slow pan that blurs the streetscape behind it.",
         "w": 1500,
         "h": 2000,
@@ -1502,12 +1502,12 @@ window.LICENSING_COLLECTIONS = [
           "Web",
           "Social media"
         ],
-        "original": "chongqing/originals/CHQ-11.jpg",
-        "web": "chongqing/web/CHQ-11.jpg"
+        "original": "chongqing/originals/CKG-11.jpg",
+        "web": "chongqing/web/CKG-11.jpg"
       },
       {
-        "id": "CHQ-12",
-        "title": "CHQ-12: Street Food and Neon Facade",
+        "id": "CKG-12",
+        "title": "CKG-12: Street Food and Neon Facade",
         "description": "A multi-level neon facade rises above a hotpot restaurant and a local specialty shop, with two pedestrians at street level.",
         "w": 1500,
         "h": 2000,
@@ -1515,12 +1515,12 @@ window.LICENSING_COLLECTIONS = [
           "Web",
           "Social media"
         ],
-        "original": "chongqing/originals/CHQ-12.jpg",
-        "web": "chongqing/web/CHQ-12.jpg"
+        "original": "chongqing/originals/CKG-12.jpg",
+        "web": "chongqing/web/CKG-12.jpg"
       },
       {
-        "id": "CHQ-13",
-        "title": "CHQ-13: Neon Plaza at Night",
+        "id": "CKG-13",
+        "title": "CKG-13: Neon Plaza at Night",
         "description": "A glowing plaza is framed by overhanging neon signs and shop fronts, with a large inflatable duck and a lone vendor on the tiled floor.",
         "w": 1500,
         "h": 2000,
@@ -1528,12 +1528,12 @@ window.LICENSING_COLLECTIONS = [
           "Web",
           "Social media"
         ],
-        "original": "chongqing/originals/CHQ-13.jpg",
-        "web": "chongqing/web/CHQ-13.jpg"
+        "original": "chongqing/originals/CKG-13.jpg",
+        "web": "chongqing/web/CKG-13.jpg"
       },
       {
-        "id": "CHQ-14",
-        "title": "CHQ-14: Night Market Crowd in Motion",
+        "id": "CKG-14",
+        "title": "CKG-14: Night Market Crowd in Motion",
         "description": "A narrow night market runs beneath a canopy of awnings, with motion-blurred pedestrians and a red light trail streaking across the foreground.",
         "w": 1500,
         "h": 2000,
@@ -1541,12 +1541,12 @@ window.LICENSING_COLLECTIONS = [
           "Web",
           "Social media"
         ],
-        "original": "chongqing/originals/CHQ-14.jpg",
-        "web": "chongqing/web/CHQ-14.jpg"
+        "original": "chongqing/originals/CKG-14.jpg",
+        "web": "chongqing/web/CKG-14.jpg"
       },
       {
-        "id": "CHQ-15",
-        "title": "CHQ-15: Red Lattice Ceiling",
+        "id": "CKG-15",
+        "title": "CKG-15: Red Lattice Ceiling",
         "description": "A geometric ceiling of red beams and illuminated square lanterns recedes diagonally, shot straight up for a graphic pattern.",
         "w": 1500,
         "h": 2000,
@@ -1554,12 +1554,12 @@ window.LICENSING_COLLECTIONS = [
           "Web",
           "Social media"
         ],
-        "original": "chongqing/originals/CHQ-15.jpg",
-        "web": "chongqing/web/CHQ-15.jpg"
+        "original": "chongqing/originals/CKG-15.jpg",
+        "web": "chongqing/web/CKG-15.jpg"
       },
       {
-        "id": "CHQ-16",
-        "title": "CHQ-16: Red Grid Facade and Two Figures",
+        "id": "CKG-16",
+        "title": "CKG-16: Red Grid Facade and Two Figures",
         "description": "A glowing red-and-white grid facade rises behind two silhouetted figures standing in the foreground, with three dark recessed openings cut into the wall.",
         "w": 1500,
         "h": 2000,
@@ -1567,12 +1567,12 @@ window.LICENSING_COLLECTIONS = [
           "Web",
           "Social media"
         ],
-        "original": "chongqing/originals/CHQ-16.jpg",
-        "web": "chongqing/web/CHQ-16.jpg"
+        "original": "chongqing/originals/CKG-16.jpg",
+        "web": "chongqing/web/CKG-16.jpg"
       },
       {
-        "id": "CHQ-17",
-        "title": "CHQ-17: LED Screen Towers at Night",
+        "id": "CKG-17",
+        "title": "CKG-17: LED Screen Towers at Night",
         "description": "Two tall towers glow with an amber LED dot-matrix pattern against a deep blue night sky, with apartment blocks blurred below.",
         "w": 1432,
         "h": 1909,
@@ -1580,8 +1580,8 @@ window.LICENSING_COLLECTIONS = [
           "Web",
           "Social media"
         ],
-        "original": "chongqing/originals/CHQ-17.jpg",
-        "web": "chongqing/web/CHQ-17.jpg"
+        "original": "chongqing/originals/CKG-17.jpg",
+        "web": "chongqing/web/CKG-17.jpg"
       }
     ]
   }

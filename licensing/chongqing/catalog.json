@@ -1,0 +1,71 @@
+[
+  {
+    "id": "CHQ-01",
+    "source": "270.jpg",
+    "title": "Liangjiang Skyline and Light Trails",
+    "description": "Stilted riverside terraces glow orange beneath a row of dark towers, with light trails from traffic streaking along the road below.",
+    "release_notes": [
+      "Hotel signage (Liangjiang Four Seasons) visible: confirm before use",
+      "Vehicle light trails: no release needed"
+    ],
+    "resolution": [
+      1500,
+      2000
+    ]
+  },
+  {
+    "id": "CHQ-02",
+    "source": "271.jpg",
+    "title": "Red Towers Above the Temple",
+    "description": "Twin red-lit towers rise above the glowing rooftops of a temple, with two visitors at the railing in the foreground.",
+    "release_notes": [
+      "Two people visible: confirm release",
+      "Building name not confirmed"
+    ],
+    "resolution": [
+      1500,
+      2000
+    ]
+  },
+  {
+    "id": "CHQ-03",
+    "source": "272.jpg",
+    "title": "Hongya Cave at Night",
+    "description": "The tiered facade of Hongya Cave glows red and gold at night, with towers and neon signage rising behind.",
+    "release_notes": [
+      "Venue signage visible (Hongya Cave, hotel signs): confirm before use"
+    ],
+    "resolution": [
+      1125,
+      1500
+    ]
+  },
+  {
+    "id": "CHQ-04",
+    "source": "273.jpg",
+    "title": "Red Bridge and the Cruise Boat",
+    "description": "A red steel truss bridge spans the river at night, its reflection rippling across the water beside a lit cruise boat, with a silhouetted visitor in the foreground.",
+    "release_notes": [
+      "Silhouetted person in foreground: confirm release",
+      "Cruise boat livery visible: confirm before use"
+    ],
+    "resolution": [
+      1500,
+      2000
+    ]
+  },
+  {
+    "id": "CHQ-05",
+    "source": "274.jpg",
+    "title": "Skybridge Between Towers",
+    "description": "A curved, illuminated skybridge links two towers, framed by dense rows of lit apartment windows.",
+    "release_notes": [
+      "Hotel branding visible (Hotel Indigo, Ascott): confirm before use",
+      "Residents visible in windows: not identifiable, confirm if used prominently"
+    ],
+    "resolution": [
+      1500,
+      2000
+    ]
+  }
+]

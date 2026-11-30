@@ -1361,6 +1361,72 @@ window.LICENSING_COLLECTIONS = [
       "designed": true
     },
     "designed": true,
-    "photos": []
+    "photos": [
+      {
+        "id": "CHQ-01",
+        "title": "CHQ-01: Liangjiang Skyline and Light Trails",
+        "description": "Stilted riverside terraces glow orange beneath a row of dark towers, with light trails from traffic streaking along the road below.",
+        "w": 1500,
+        "h": 2000,
+        "uses": [
+          "Web",
+          "Social media"
+        ],
+        "original": "chongqing/originals/CHQ-01.jpg",
+        "web": "chongqing/web/CHQ-01.jpg"
+      },
+      {
+        "id": "CHQ-02",
+        "title": "CHQ-02: Red Towers Above the Temple",
+        "description": "Twin red-lit towers rise above the glowing rooftops of a temple, with two visitors at the railing in the foreground.",
+        "w": 1500,
+        "h": 2000,
+        "uses": [
+          "Web",
+          "Social media"
+        ],
+        "original": "chongqing/originals/CHQ-02.jpg",
+        "web": "chongqing/web/CHQ-02.jpg"
+      },
+      {
+        "id": "CHQ-03",
+        "title": "CHQ-03: Hongya Cave at Night",
+        "description": "The tiered facade of Hongya Cave glows red and gold at night, with towers and neon signage rising behind.",
+        "w": 1125,
+        "h": 1500,
+        "uses": [
+          "Web",
+          "Social media"
+        ],
+        "original": "chongqing/originals/CHQ-03.jpg",
+        "web": "chongqing/web/CHQ-03.jpg"
+      },
+      {
+        "id": "CHQ-04",
+        "title": "CHQ-04: Red Bridge and the Cruise Boat",
+        "description": "A red steel truss bridge spans the river at night, its reflection rippling across the water beside a lit cruise boat, with a silhouetted visitor in the foreground.",
+        "w": 1500,
+        "h": 2000,
+        "uses": [
+          "Web",
+          "Social media"
+        ],
+        "original": "chongqing/originals/CHQ-04.jpg",
+        "web": "chongqing/web/CHQ-04.jpg"
+      },
+      {
+        "id": "CHQ-05",
+        "title": "CHQ-05: Skybridge Between Towers",
+        "description": "A curved, illuminated skybridge links two towers, framed by dense rows of lit apartment windows.",
+        "w": 1500,
+        "h": 2000,
+        "uses": [
+          "Web",
+          "Social media"
+        ],
+        "original": "chongqing/originals/CHQ-05.jpg",
+        "web": "chongqing/web/CHQ-05.jpg"
+      }
+    ]
   }
 ];

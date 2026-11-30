@@ -1556,6 +1556,32 @@ window.LICENSING_COLLECTIONS = [
         ],
         "original": "chongqing/originals/CHQ-15.jpg",
         "web": "chongqing/web/CHQ-15.jpg"
+      },
+      {
+        "id": "CHQ-16",
+        "title": "CHQ-16: Red Grid Facade and Two Figures",
+        "description": "A glowing red-and-white grid facade rises behind two silhouetted figures standing in the foreground, with three dark recessed openings cut into the wall.",
+        "w": 1500,
+        "h": 2000,
+        "uses": [
+          "Web",
+          "Social media"
+        ],
+        "original": "chongqing/originals/CHQ-16.jpg",
+        "web": "chongqing/web/CHQ-16.jpg"
+      },
+      {
+        "id": "CHQ-17",
+        "title": "CHQ-17: LED Screen Towers at Night",
+        "description": "Two tall towers glow with an amber LED dot-matrix pattern against a deep blue night sky, with apartment blocks blurred below.",
+        "w": 1432,
+        "h": 1909,
+        "uses": [
+          "Web",
+          "Social media"
+        ],
+        "original": "chongqing/originals/CHQ-17.jpg",
+        "web": "chongqing/web/CHQ-17.jpg"
       }
     ]
   }

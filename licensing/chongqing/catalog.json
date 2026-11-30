@@ -204,5 +204,33 @@
       1500,
       2000
     ]
+  },
+  {
+    "id": "CHQ-16",
+    "source": "285.jpg",
+    "title": "Red Grid Facade and Two Figures",
+    "description": "A glowing red-and-white grid facade rises behind two silhouetted figures standing in the foreground, with three dark recessed openings cut into the wall.",
+    "release_notes": [
+      "Two people visible (silhouette): confirm release if used prominently",
+      "Architectural lighting installation: confirm permission"
+    ],
+    "resolution": [
+      1500,
+      2000
+    ]
+  },
+  {
+    "id": "CHQ-17",
+    "source": "286.jpg",
+    "title": "LED Screen Towers at Night",
+    "description": "Two tall towers glow with an amber LED dot-matrix pattern against a deep blue night sky, with apartment blocks blurred below.",
+    "release_notes": [
+      "Building and screen content not confirmed: confirm before use",
+      "Residential windows visible: not identifiable"
+    ],
+    "resolution": [
+      1432,
+      1909
+    ]
   }
 ]

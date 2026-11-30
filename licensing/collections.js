@@ -1351,5 +1351,16 @@ window.LICENSING_COLLECTIONS = [
     },
     "designed": true,
     "photos": []
+  },
+  {
+    "slug": "chongqing",
+    "title": "Chongqing",
+    "description": "Chongqing, China.",
+    "cover": {
+      "src": "licensing/covers/chongqing.jpg",
+      "designed": true
+    },
+    "designed": true,
+    "photos": []
   }
 ];

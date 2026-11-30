@@ -134,5 +134,75 @@
       1500,
       2000
     ]
+  },
+  {
+    "id": "CHQ-11",
+    "source": "280.jpg",
+    "title": "Taxi Under Neon Signs",
+    "description": "A yellow taxi cuts through the frame beneath towering neon signs, shot with a slow pan that blurs the streetscape behind it.",
+    "release_notes": [
+      "Taxi livery and roof sign visible: confirm before use",
+      "Street signage (Shuangta, billboards) visible: confirm before use"
+    ],
+    "resolution": [
+      1500,
+      2000
+    ]
+  },
+  {
+    "id": "CHQ-12",
+    "source": "281.jpg",
+    "title": "Street Food and Neon Facade",
+    "description": "A multi-level neon facade rises above a hotpot restaurant and a local specialty shop, with two pedestrians at street level.",
+    "release_notes": [
+      "Restaurant and store signage (Qiu Niang Niang Hotpot, others) visible: confirm before use",
+      "Two people visible: confirm release"
+    ],
+    "resolution": [
+      1500,
+      2000
+    ]
+  },
+  {
+    "id": "CHQ-13",
+    "source": "282.jpg",
+    "title": "Neon Plaza at Night",
+    "description": "A glowing plaza is framed by overhanging neon signs and shop fronts, with a large inflatable duck and a lone vendor on the tiled floor.",
+    "release_notes": [
+      "Mall and brand signage visible (Hotpot, Ice Cream, KTV, others): confirm before use",
+      "Inflatable duck is a character branding item: confirm before use",
+      "Vendor and visitors visible: confirm release"
+    ],
+    "resolution": [
+      1500,
+      2000
+    ]
+  },
+  {
+    "id": "CHQ-14",
+    "source": "283.jpg",
+    "title": "Night Market Crowd in Motion",
+    "description": "A narrow night market runs beneath a canopy of awnings, with motion-blurred pedestrians and a red light trail streaking across the foreground.",
+    "release_notes": [
+      "Pedestrians visible (motion-blurred): confirm release if used prominently",
+      "Shop and hotel signage visible: confirm before use"
+    ],
+    "resolution": [
+      1500,
+      2000
+    ]
+  },
+  {
+    "id": "CHQ-15",
+    "source": "284.jpg",
+    "title": "Red Lattice Ceiling",
+    "description": "A geometric ceiling of red beams and illuminated square lanterns recedes diagonally, shot straight up for a graphic pattern.",
+    "release_notes": [
+      "Public architectural installation: confirm permission for commercial use"
+    ],
+    "resolution": [
+      1500,
+      2000
+    ]
   }
 ]

@@ -1491,6 +1491,71 @@ window.LICENSING_COLLECTIONS = [
         ],
         "original": "chongqing/originals/CHQ-10.jpg",
         "web": "chongqing/web/CHQ-10.jpg"
+      },
+      {
+        "id": "CHQ-11",
+        "title": "CHQ-11: Taxi Under Neon Signs",
+        "description": "A yellow taxi cuts through the frame beneath towering neon signs, shot with a slow pan that blurs the streetscape behind it.",
+        "w": 1500,
+        "h": 2000,
+        "uses": [
+          "Web",
+          "Social media"
+        ],
+        "original": "chongqing/originals/CHQ-11.jpg",
+        "web": "chongqing/web/CHQ-11.jpg"
+      },
+      {
+        "id": "CHQ-12",
+        "title": "CHQ-12: Street Food and Neon Facade",
+        "description": "A multi-level neon facade rises above a hotpot restaurant and a local specialty shop, with two pedestrians at street level.",
+        "w": 1500,
+        "h": 2000,
+        "uses": [
+          "Web",
+          "Social media"
+        ],
+        "original": "chongqing/originals/CHQ-12.jpg",
+        "web": "chongqing/web/CHQ-12.jpg"
+      },
+      {
+        "id": "CHQ-13",
+        "title": "CHQ-13: Neon Plaza at Night",
+        "description": "A glowing plaza is framed by overhanging neon signs and shop fronts, with a large inflatable duck and a lone vendor on the tiled floor.",
+        "w": 1500,
+        "h": 2000,
+        "uses": [
+          "Web",
+          "Social media"
+        ],
+        "original": "chongqing/originals/CHQ-13.jpg",
+        "web": "chongqing/web/CHQ-13.jpg"
+      },
+      {
+        "id": "CHQ-14",
+        "title": "CHQ-14: Night Market Crowd in Motion",
+        "description": "A narrow night market runs beneath a canopy of awnings, with motion-blurred pedestrians and a red light trail streaking across the foreground.",
+        "w": 1500,
+        "h": 2000,
+        "uses": [
+          "Web",
+          "Social media"
+        ],
+        "original": "chongqing/originals/CHQ-14.jpg",
+        "web": "chongqing/web/CHQ-14.jpg"
+      },
+      {
+        "id": "CHQ-15",
+        "title": "CHQ-15: Red Lattice Ceiling",
+        "description": "A geometric ceiling of red beams and illuminated square lanterns recedes diagonally, shot straight up for a graphic pattern.",
+        "w": 1500,
+        "h": 2000,
+        "uses": [
+          "Web",
+          "Social media"
+        ],
+        "original": "chongqing/originals/CHQ-15.jpg",
+        "web": "chongqing/web/CHQ-15.jpg"
       }
     ]
   }

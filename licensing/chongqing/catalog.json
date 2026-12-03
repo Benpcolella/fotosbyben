@@ -382,5 +382,75 @@
       2000,
       1333
     ]
+  },
+  {
+    "id": "CKG-24",
+    "source": "298.jpg",
+    "title": "Hongya Cave Overlook",
+    "description": "A rainy overlook of Hongya Cave's tiered red-lit facade, with a white cable-stayed bridge across the river and a stone sculpture on the waterfront below.",
+    "release_notes": [
+      "Venue and shop signage visible (Hongya Cave, Jinyuan): confirm before use",
+      "Visitors on the waterfront: confirm release if used prominently"
+    ],
+    "resolution": [
+      1125,
+      1500
+    ]
+  },
+  {
+    "id": "CKG-25",
+    "source": "299.jpg",
+    "title": "Pagoda and Lovers Under a Pink Parasol",
+    "description": "A green-tiled pagoda rises above dense foliage, while two people in white stand by a stone railing at the edge of a lotus pond, one holding a pink parasol.",
+    "release_notes": [
+      "Two people visible: confirm release",
+      "Garden name not confirmed"
+    ],
+    "resolution": [
+      1125,
+      1500
+    ]
+  },
+  {
+    "id": "CKG-26",
+    "source": "300.jpg",
+    "title": "Tea Garden Gathering",
+    "description": "Locals sit at stone tables beneath broad trees, with a green-roofed pavilion and a curved stone bridge framing the scene.",
+    "release_notes": [
+      "Several people visible: confirm release if used prominently",
+      "Park name not confirmed"
+    ],
+    "resolution": [
+      1125,
+      1500
+    ]
+  },
+  {
+    "id": "CKG-27",
+    "source": "301.jpg",
+    "title": "Aerial Stairwell in Stone",
+    "description": "An aerial view looks down on a white-edged stone stairwell cutting through a tiled plaza, framed by dense tree canopy, with a pedestrian at the lower left.",
+    "release_notes": [
+      "Pedestrians visible: confirm release",
+      "Building name not confirmed"
+    ],
+    "resolution": [
+      1125,
+      1500
+    ]
+  },
+  {
+    "id": "CKG-28",
+    "source": "302.jpg",
+    "title": "Rooftop Over the Half-Built Block",
+    "description": "A lone figure stands on a rooftop among construction debris, with a glowing arched skybridge spanning towers behind a dusky, overcast sky.",
+    "release_notes": [
+      "Person visible: confirm release",
+      "Hotel branding on towers (Ascott, Hotel Indigo): confirm before use"
+    ],
+    "resolution": [
+      1500,
+      2000
+    ]
   }
 ]

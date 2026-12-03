@@ -1747,6 +1747,71 @@ window.LICENSING_COLLECTIONS = [
         ],
         "original": "chongqing/originals/CKG-23.jpg",
         "web": "chongqing/web/CKG-23.jpg"
+      },
+      {
+        "id": "CKG-24",
+        "title": "CKG-24: Hongya Cave Overlook",
+        "description": "A rainy overlook of Hongya Cave's tiered red-lit facade, with a white cable-stayed bridge across the river and a stone sculpture on the waterfront below.",
+        "w": 1125,
+        "h": 1500,
+        "uses": [
+          "Web",
+          "Social media"
+        ],
+        "original": "chongqing/originals/CKG-24.jpg",
+        "web": "chongqing/web/CKG-24.jpg"
+      },
+      {
+        "id": "CKG-25",
+        "title": "CKG-25: Pagoda and Lovers Under a Pink Parasol",
+        "description": "A green-tiled pagoda rises above dense foliage, while two people in white stand by a stone railing at the edge of a lotus pond, one holding a pink parasol.",
+        "w": 1125,
+        "h": 1500,
+        "uses": [
+          "Web",
+          "Social media"
+        ],
+        "original": "chongqing/originals/CKG-25.jpg",
+        "web": "chongqing/web/CKG-25.jpg"
+      },
+      {
+        "id": "CKG-26",
+        "title": "CKG-26: Tea Garden Gathering",
+        "description": "Locals sit at stone tables beneath broad trees, with a green-roofed pavilion and a curved stone bridge framing the scene.",
+        "w": 1125,
+        "h": 1500,
+        "uses": [
+          "Web",
+          "Social media"
+        ],
+        "original": "chongqing/originals/CKG-26.jpg",
+        "web": "chongqing/web/CKG-26.jpg"
+      },
+      {
+        "id": "CKG-27",
+        "title": "CKG-27: Aerial Stairwell in Stone",
+        "description": "An aerial view looks down on a white-edged stone stairwell cutting through a tiled plaza, framed by dense tree canopy, with a pedestrian at the lower left.",
+        "w": 1125,
+        "h": 1500,
+        "uses": [
+          "Web",
+          "Social media"
+        ],
+        "original": "chongqing/originals/CKG-27.jpg",
+        "web": "chongqing/web/CKG-27.jpg"
+      },
+      {
+        "id": "CKG-28",
+        "title": "CKG-28: Rooftop Over the Half-Built Block",
+        "description": "A lone figure stands on a rooftop among construction debris, with a glowing arched skybridge spanning towers behind a dusky, overcast sky.",
+        "w": 1500,
+        "h": 2000,
+        "uses": [
+          "Web",
+          "Social media"
+        ],
+        "original": "chongqing/originals/CKG-28.jpg",
+        "web": "chongqing/web/CKG-28.jpg"
       }
     ]
   }

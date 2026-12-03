@@ -232,5 +232,114 @@
       1432,
       1909
     ]
+  },
+  {
+    "id": "CKG-18",
+    "source": "287.jpg",
+    "title": "Stone Arch Bridge in the Garden",
+    "description": "A woman in white holds a pale parasol as she stands on a stone arch bridge, framed by overhanging trees and reflected in dark still water.",
+    "release_notes": [
+      "Person visible: confirm release",
+      "Garden location not confirmed"
+    ],
+    "resolution": [
+      4160,
+      5547
+    ]
+  },
+  {
+    "id": "CKG-19",
+    "source": "288.jpg",
+    "title": "Monorail Through the Forest",
+    "description": "A white-and-green monorail curves down a steep, densely wooded hillside, shot from above to show the line of the track.",
+    "release_notes": [
+      "Transit livery visible: confirm before use",
+      "Location not confirmed as Chongqing monorail: confirm"
+    ],
+    "resolution": [
+      4160,
+      5547
+    ]
+  },
+  {
+    "id": "CKG-20",
+    "source": "289.jpg",
+    "title": "Pavilion and Lotus Pond",
+    "description": "A green-roofed pavilion rises above a stone wall, with two visitors under a pink parasol beside the railing and lotus leaves in the foreground.",
+    "release_notes": [
+      "Two people visible: confirm release"
+    ],
+    "resolution": [
+      4160,
+      5547
+    ]
+  },
+  {
+    "id": "CKG-21",
+    "source": "290.jpg",
+    "title": "Garden Tea Terrace",
+    "description": "Locals gather at stone tables beneath a large tree, with a green-and-gold pavilion behind and a stone footbridge in the foreground.",
+    "release_notes": [
+      "Multiple people visible: confirm release before commercial use"
+    ],
+    "resolution": [
+      4160,
+      5547
+    ]
+  },
+  {
+    "id": "CKG-22",
+    "source": "291.jpg",
+    "title": "Geometric Staircase from Above",
+    "description": "An overhead view of a pale-tiled, angular staircase set into a dark paved plaza, with two pedestrians at the edges framing the scale.",
+    "release_notes": [
+      "Two people visible (small, overhead): confirm release if prominent"
+    ],
+    "resolution": [
+      4160,
+      5547
+    ]
+  },
+  {
+    "id": "CKG-18",
+    "source": "292.jpg",
+    "title": "Apartment Towers and Lit Restaurants",
+    "description": "Dense residential towers rise above a glowing row of restaurant windows and red neon signage, shot at night with a deep, cool palette.",
+    "release_notes": [
+      "Restaurant and store signage visible: confirm before use",
+      "Residential windows visible: not identifiable"
+    ],
+    "resolution": [
+      2000,
+      1333
+    ]
+  },
+  {
+    "id": "CKG-19",
+    "source": "293.jpg",
+    "title": "Stilted Houses Through the Stone Arch",
+    "description": "A stone archway frames timber-and-plaster houses with tiled roofs, while a man on a phone walks up the stone steps below.",
+    "release_notes": [
+      "Person visible: confirm release",
+      "Shop sign in the street: confirm before use"
+    ],
+    "resolution": [
+      2000,
+      1334
+    ]
+  },
+  {
+    "id": "CKG-20",
+    "source": "294.jpg",
+    "title": "Clock Tower and Pagoda Over the River",
+    "description": "A pagoda-style building glows in the foreground beside a clock tower, with pink-lit towers and a red bridge across the river at dusk.",
+    "release_notes": [
+      "Clock tower and landmark buildings: confirm name and permission",
+      "Boats on the river: no release needed"
+    ],
+    "resolution": [
+      2000,
+      1125
+    ]
   }
 ]

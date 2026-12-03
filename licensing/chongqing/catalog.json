@@ -606,5 +606,61 @@
       1125,
       1500
     ]
+  },
+  {
+    "id": "CKG-40",
+    "source": "314.jpg",
+    "title": "Pagoda Reflected in the Garden Pond",
+    "description": "A green-roofed pavilion stands on a red-railed stone platform above a still garden pond, its reflection rippling below.",
+    "release_notes": [
+      "Garden name not confirmed",
+      "Visitors on the platform: confirm release if used prominently"
+    ],
+    "resolution": [
+      1500,
+      2000
+    ]
+  },
+  {
+    "id": "CKG-41",
+    "source": "315.jpg",
+    "title": "Lone Figure on the Arched Stone Bridge",
+    "description": "A woman holds a white paper parasol on a moss-covered double-arch stone bridge, framed by overhanging trees and reflected in dark water.",
+    "release_notes": [
+      "Person visible: confirm release",
+      "Garden and bridge name not confirmed"
+    ],
+    "resolution": [
+      1125,
+      1500
+    ]
+  },
+  {
+    "id": "CKG-42",
+    "source": "316.jpg",
+    "title": "Tower Facades Seen from Below",
+    "description": "Looking up at two towers with curved, rounded crowns and rows of balconies, framed by leaves against a pale sky.",
+    "release_notes": [
+      "Building names not confirmed",
+      "Residential towers: no release needed for exteriors"
+    ],
+    "resolution": [
+      1125,
+      1500
+    ]
+  },
+  {
+    "id": "CKG-43",
+    "source": "317.jpg",
+    "title": "Monorail Through the Forest",
+    "description": "An aerial view of a white monorail train winding along its elevated track through dense, green hillside forest.",
+    "release_notes": [
+      "Monorail livery visible: confirm before use",
+      "Line name not confirmed"
+    ],
+    "resolution": [
+      1125,
+      1500
+    ]
   }
 ]

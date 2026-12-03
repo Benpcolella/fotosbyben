@@ -1955,6 +1955,58 @@ window.LICENSING_COLLECTIONS = [
         ],
         "original": "chongqing/originals/CKG-39.jpg",
         "web": "chongqing/web/CKG-39.jpg"
+      },
+      {
+        "id": "CKG-40",
+        "title": "CKG-40: Pagoda Reflected in the Garden Pond",
+        "description": "A green-roofed pavilion stands on a red-railed stone platform above a still garden pond, its reflection rippling below.",
+        "w": 1500,
+        "h": 2000,
+        "uses": [
+          "Web",
+          "Social media"
+        ],
+        "original": "chongqing/originals/CKG-40.jpg",
+        "web": "chongqing/web/CKG-40.jpg"
+      },
+      {
+        "id": "CKG-41",
+        "title": "CKG-41: Lone Figure on the Arched Stone Bridge",
+        "description": "A woman holds a white paper parasol on a moss-covered double-arch stone bridge, framed by overhanging trees and reflected in dark water.",
+        "w": 1125,
+        "h": 1500,
+        "uses": [
+          "Web",
+          "Social media"
+        ],
+        "original": "chongqing/originals/CKG-41.jpg",
+        "web": "chongqing/web/CKG-41.jpg"
+      },
+      {
+        "id": "CKG-42",
+        "title": "CKG-42: Tower Facades Seen from Below",
+        "description": "Looking up at two towers with curved, rounded crowns and rows of balconies, framed by leaves against a pale sky.",
+        "w": 1125,
+        "h": 1500,
+        "uses": [
+          "Web",
+          "Social media"
+        ],
+        "original": "chongqing/originals/CKG-42.jpg",
+        "web": "chongqing/web/CKG-42.jpg"
+      },
+      {
+        "id": "CKG-43",
+        "title": "CKG-43: Monorail Through the Forest",
+        "description": "An aerial view of a white monorail train winding along its elevated track through dense, green hillside forest.",
+        "w": 1125,
+        "h": 1500,
+        "uses": [
+          "Web",
+          "Social media"
+        ],
+        "original": "chongqing/originals/CKG-43.jpg",
+        "web": "chongqing/web/CKG-43.jpg"
       }
     ]
   }

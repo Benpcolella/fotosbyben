@@ -452,5 +452,75 @@
       1500,
       2000
     ]
+  },
+  {
+    "id": "CKG-29",
+    "source": "303.jpg",
+    "title": "Red Sculpture Before the Glass Tower",
+    "description": "A bold red steel sculpture with mirrored panels stands at the foot of a white office tower, with willow trees and a cascading water feature below.",
+    "release_notes": [
+      "Public artwork: confirm artist and permission",
+      "Office workers visible in windows: not identifiable"
+    ],
+    "resolution": [
+      1500,
+      2000
+    ]
+  },
+  {
+    "id": "CKG-30",
+    "source": "304.jpg",
+    "title": "Street Life Beneath the Twin Towers",
+    "description": "A busy street rises toward a pair of glass towers, with a pink-and-cream heritage building, scooters and a delivery truck below.",
+    "release_notes": [
+      "Brand and building signage visible (Indigo, Ascott, Gangyu Plaza): confirm before use",
+      "Pedestrians visible: confirm release if used prominently"
+    ],
+    "resolution": [
+      1125,
+      1500
+    ]
+  },
+  {
+    "id": "CKG-31",
+    "source": "305.jpg",
+    "title": "Porters and the Cable-Stayed Pylon",
+    "description": "Two men haul large bundles across a busy street, with a white cable-stayed pylon and its red cables rising above the rooftops.",
+    "release_notes": [
+      "Two people visible: confirm release",
+      "Vehicle and shop signage visible: confirm before use"
+    ],
+    "resolution": [
+      1500,
+      2000
+    ]
+  },
+  {
+    "id": "CKG-32",
+    "source": "306.jpg",
+    "title": "Lone Walker Under the Stone Arch",
+    "description": "A man in a brown sweater walks down the stone steps through a stone archway, with tiled-roof houses and a hotel sign beyond.",
+    "release_notes": [
+      "Person visible: confirm release",
+      "Hotel signage (Shengjia Hotel): confirm before use"
+    ],
+    "resolution": [
+      1500,
+      2000
+    ]
+  },
+  {
+    "id": "CKG-33",
+    "source": "307.jpg",
+    "title": "Red Cable Car Above the Rooftops",
+    "description": "A red cable car glides between dense apartment towers, above a row of tiled-roof houses in the foreground.",
+    "release_notes": [
+      "Cable car livery visible: confirm before use",
+      "Residential windows visible: not identifiable"
+    ],
+    "resolution": [
+      1125,
+      1500
+    ]
   }
 ]

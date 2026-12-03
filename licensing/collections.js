@@ -1812,6 +1812,71 @@ window.LICENSING_COLLECTIONS = [
         ],
         "original": "chongqing/originals/CKG-28.jpg",
         "web": "chongqing/web/CKG-28.jpg"
+      },
+      {
+        "id": "CKG-29",
+        "title": "CKG-29: Red Sculpture Before the Glass Tower",
+        "description": "A bold red steel sculpture with mirrored panels stands at the foot of a white office tower, with willow trees and a cascading water feature below.",
+        "w": 1500,
+        "h": 2000,
+        "uses": [
+          "Web",
+          "Social media"
+        ],
+        "original": "chongqing/originals/CKG-29.jpg",
+        "web": "chongqing/web/CKG-29.jpg"
+      },
+      {
+        "id": "CKG-30",
+        "title": "CKG-30: Street Life Beneath the Twin Towers",
+        "description": "A busy street rises toward a pair of glass towers, with a pink-and-cream heritage building, scooters and a delivery truck below.",
+        "w": 1125,
+        "h": 1500,
+        "uses": [
+          "Web",
+          "Social media"
+        ],
+        "original": "chongqing/originals/CKG-30.jpg",
+        "web": "chongqing/web/CKG-30.jpg"
+      },
+      {
+        "id": "CKG-31",
+        "title": "CKG-31: Porters and the Cable-Stayed Pylon",
+        "description": "Two men haul large bundles across a busy street, with a white cable-stayed pylon and its red cables rising above the rooftops.",
+        "w": 1500,
+        "h": 2000,
+        "uses": [
+          "Web",
+          "Social media"
+        ],
+        "original": "chongqing/originals/CKG-31.jpg",
+        "web": "chongqing/web/CKG-31.jpg"
+      },
+      {
+        "id": "CKG-32",
+        "title": "CKG-32: Lone Walker Under the Stone Arch",
+        "description": "A man in a brown sweater walks down the stone steps through a stone archway, with tiled-roof houses and a hotel sign beyond.",
+        "w": 1500,
+        "h": 2000,
+        "uses": [
+          "Web",
+          "Social media"
+        ],
+        "original": "chongqing/originals/CKG-32.jpg",
+        "web": "chongqing/web/CKG-32.jpg"
+      },
+      {
+        "id": "CKG-33",
+        "title": "CKG-33: Red Cable Car Above the Rooftops",
+        "description": "A red cable car glides between dense apartment towers, above a row of tiled-roof houses in the foreground.",
+        "w": 1125,
+        "h": 1500,
+        "uses": [
+          "Web",
+          "Social media"
+        ],
+        "original": "chongqing/originals/CKG-33.jpg",
+        "web": "chongqing/web/CKG-33.jpg"
       }
     ]
   }

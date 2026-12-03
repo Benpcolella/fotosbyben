@@ -235,73 +235,6 @@
   },
   {
     "id": "CKG-18",
-    "source": "287.jpg",
-    "title": "Stone Arch Bridge in the Garden",
-    "description": "A woman in white holds a pale parasol as she stands on a stone arch bridge, framed by overhanging trees and reflected in dark still water.",
-    "release_notes": [
-      "Person visible: confirm release",
-      "Garden location not confirmed"
-    ],
-    "resolution": [
-      4160,
-      5547
-    ]
-  },
-  {
-    "id": "CKG-19",
-    "source": "288.jpg",
-    "title": "Monorail Through the Forest",
-    "description": "A white-and-green monorail curves down a steep, densely wooded hillside, shot from above to show the line of the track.",
-    "release_notes": [
-      "Transit livery visible: confirm before use",
-      "Location not confirmed as Chongqing monorail: confirm"
-    ],
-    "resolution": [
-      4160,
-      5547
-    ]
-  },
-  {
-    "id": "CKG-20",
-    "source": "289.jpg",
-    "title": "Pavilion and Lotus Pond",
-    "description": "A green-roofed pavilion rises above a stone wall, with two visitors under a pink parasol beside the railing and lotus leaves in the foreground.",
-    "release_notes": [
-      "Two people visible: confirm release"
-    ],
-    "resolution": [
-      4160,
-      5547
-    ]
-  },
-  {
-    "id": "CKG-21",
-    "source": "290.jpg",
-    "title": "Garden Tea Terrace",
-    "description": "Locals gather at stone tables beneath a large tree, with a green-and-gold pavilion behind and a stone footbridge in the foreground.",
-    "release_notes": [
-      "Multiple people visible: confirm release before commercial use"
-    ],
-    "resolution": [
-      4160,
-      5547
-    ]
-  },
-  {
-    "id": "CKG-22",
-    "source": "291.jpg",
-    "title": "Geometric Staircase from Above",
-    "description": "An overhead view of a pale-tiled, angular staircase set into a dark paved plaza, with two pedestrians at the edges framing the scale.",
-    "release_notes": [
-      "Two people visible (small, overhead): confirm release if prominent"
-    ],
-    "resolution": [
-      4160,
-      5547
-    ]
-  },
-  {
-    "id": "CKG-18",
     "source": "292.jpg",
     "title": "Apartment Towers and Lit Restaurants",
     "description": "Dense residential towers rise above a glowing row of restaurant windows and red neon signage, shot at night with a deep, cool palette.",
@@ -676,6 +609,73 @@
     "resolution": [
       1500,
       2000
+    ]
+  },
+  {
+    "id": "CKG-45",
+    "source": "287.jpg",
+    "title": "Stone Arch Bridge in the Garden",
+    "description": "A woman in white holds a pale parasol as she stands on a stone arch bridge, framed by overhanging trees and reflected in dark still water.",
+    "release_notes": [
+      "Person visible: confirm release",
+      "Garden location not confirmed"
+    ],
+    "resolution": [
+      768,
+      1024
+    ]
+  },
+  {
+    "id": "CKG-46",
+    "source": "288.jpg",
+    "title": "Monorail Through the Forest",
+    "description": "A white-and-green monorail curves down a steep, densely wooded hillside, shot from above to show the line of the track.",
+    "release_notes": [
+      "Transit livery visible: confirm before use",
+      "Location not confirmed as Chongqing monorail: confirm"
+    ],
+    "resolution": [
+      768,
+      1024
+    ]
+  },
+  {
+    "id": "CKG-47",
+    "source": "289.jpg",
+    "title": "Pavilion and Lotus Pond",
+    "description": "A green-roofed pavilion rises above a stone wall, with two visitors under a pink parasol beside the railing and lotus leaves in the foreground.",
+    "release_notes": [
+      "Two people visible: confirm release"
+    ],
+    "resolution": [
+      768,
+      1024
+    ]
+  },
+  {
+    "id": "CKG-48",
+    "source": "290.jpg",
+    "title": "Garden Tea Terrace",
+    "description": "Locals gather at stone tables beneath a large tree, with a green-and-gold pavilion behind and a stone footbridge in the foreground.",
+    "release_notes": [
+      "Multiple people visible: confirm release before commercial use"
+    ],
+    "resolution": [
+      768,
+      1024
+    ]
+  },
+  {
+    "id": "CKG-49",
+    "source": "291.jpg",
+    "title": "Geometric Staircase from Above",
+    "description": "An overhead view of a pale-tiled, angular staircase set into a dark paved plaza, with two pedestrians at the edges framing the scale.",
+    "release_notes": [
+      "Two people visible (small, overhead): confirm release if prominent"
+    ],
+    "resolution": [
+      768,
+      1024
     ]
   }
 ]

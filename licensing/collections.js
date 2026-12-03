@@ -1629,76 +1629,6 @@ window.LICENSING_COLLECTIONS = [
       },
       {
         "id": "CKG-18",
-        "title": "CKG-18: Stone Arch Bridge in the Garden",
-        "description": "A woman in white holds a pale parasol as she stands on a stone arch bridge, framed by overhanging trees and reflected in dark still water.",
-        "w": 4160,
-        "h": 5547,
-        "uses": [
-          "Web",
-          "Social media",
-          "Print up to 20.8 × 27.7 in (200 dpi)"
-        ],
-        "original": "chongqing/originals/CKG-18.jpg",
-        "web": "chongqing/web/CKG-18.jpg"
-      },
-      {
-        "id": "CKG-19",
-        "title": "CKG-19: Monorail Through the Forest",
-        "description": "A white-and-green monorail curves down a steep, densely wooded hillside, shot from above to show the line of the track.",
-        "w": 4160,
-        "h": 5547,
-        "uses": [
-          "Web",
-          "Social media",
-          "Print up to 20.8 × 27.7 in (200 dpi)"
-        ],
-        "original": "chongqing/originals/CKG-19.jpg",
-        "web": "chongqing/web/CKG-19.jpg"
-      },
-      {
-        "id": "CKG-20",
-        "title": "CKG-20: Pavilion and Lotus Pond",
-        "description": "A green-roofed pavilion rises above a stone wall, with two visitors under a pink parasol beside the railing and lotus leaves in the foreground.",
-        "w": 4160,
-        "h": 5547,
-        "uses": [
-          "Web",
-          "Social media",
-          "Print up to 20.8 × 27.7 in (200 dpi)"
-        ],
-        "original": "chongqing/originals/CKG-20.jpg",
-        "web": "chongqing/web/CKG-20.jpg"
-      },
-      {
-        "id": "CKG-21",
-        "title": "CKG-21: Garden Tea Terrace",
-        "description": "Locals gather at stone tables beneath a large tree, with a green-and-gold pavilion behind and a stone footbridge in the foreground.",
-        "w": 4160,
-        "h": 5547,
-        "uses": [
-          "Web",
-          "Social media",
-          "Print up to 20.8 × 27.7 in (200 dpi)"
-        ],
-        "original": "chongqing/originals/CKG-21.jpg",
-        "web": "chongqing/web/CKG-21.jpg"
-      },
-      {
-        "id": "CKG-22",
-        "title": "CKG-22: Geometric Staircase from Above",
-        "description": "An overhead view of a pale-tiled, angular staircase set into a dark paved plaza, with two pedestrians at the edges framing the scale.",
-        "w": 4160,
-        "h": 5547,
-        "uses": [
-          "Web",
-          "Social media",
-          "Print up to 20.8 × 27.7 in (200 dpi)"
-        ],
-        "original": "chongqing/originals/CKG-22.jpg",
-        "web": "chongqing/web/CKG-22.jpg"
-      },
-      {
-        "id": "CKG-18",
         "title": "CKG-18: Apartment Towers and Lit Restaurants",
         "description": "Dense residential towers rise above a glowing row of restaurant windows and red neon signage, shot at night with a deep, cool palette.",
         "w": 2000,
@@ -2047,6 +1977,66 @@ window.LICENSING_COLLECTIONS = [
         ],
         "original": "chongqing/originals/CKG-44.jpg",
         "web": "chongqing/web/CKG-44.jpg"
+      },
+      {
+        "id": "CKG-45",
+        "title": "CKG-45: Stone Arch Bridge in the Garden",
+        "description": "A woman in white holds a pale parasol as she stands on a stone arch bridge, framed by overhanging trees and reflected in dark still water.",
+        "w": 768,
+        "h": 1024,
+        "uses": [
+          "Web (small)"
+        ],
+        "original": "chongqing/originals/CKG-45.jpg",
+        "web": "chongqing/web/CKG-45.jpg"
+      },
+      {
+        "id": "CKG-46",
+        "title": "CKG-46: Monorail Through the Forest",
+        "description": "A white-and-green monorail curves down a steep, densely wooded hillside, shot from above to show the line of the track.",
+        "w": 768,
+        "h": 1024,
+        "uses": [
+          "Web (small)"
+        ],
+        "original": "chongqing/originals/CKG-46.jpg",
+        "web": "chongqing/web/CKG-46.jpg"
+      },
+      {
+        "id": "CKG-47",
+        "title": "CKG-47: Pavilion and Lotus Pond",
+        "description": "A green-roofed pavilion rises above a stone wall, with two visitors under a pink parasol beside the railing and lotus leaves in the foreground.",
+        "w": 768,
+        "h": 1024,
+        "uses": [
+          "Web (small)"
+        ],
+        "original": "chongqing/originals/CKG-47.jpg",
+        "web": "chongqing/web/CKG-47.jpg"
+      },
+      {
+        "id": "CKG-48",
+        "title": "CKG-48: Garden Tea Terrace",
+        "description": "Locals gather at stone tables beneath a large tree, with a green-and-gold pavilion behind and a stone footbridge in the foreground.",
+        "w": 768,
+        "h": 1024,
+        "uses": [
+          "Web (small)"
+        ],
+        "original": "chongqing/originals/CKG-48.jpg",
+        "web": "chongqing/web/CKG-48.jpg"
+      },
+      {
+        "id": "CKG-49",
+        "title": "CKG-49: Geometric Staircase from Above",
+        "description": "An overhead view of a pale-tiled, angular staircase set into a dark paved plaza, with two pedestrians at the edges framing the scale.",
+        "w": 768,
+        "h": 1024,
+        "uses": [
+          "Web (small)"
+        ],
+        "original": "chongqing/originals/CKG-49.jpg",
+        "web": "chongqing/web/CKG-49.jpg"
       }
     ]
   }

@@ -2007,6 +2007,19 @@ window.LICENSING_COLLECTIONS = [
         ],
         "original": "chongqing/originals/CKG-43.jpg",
         "web": "chongqing/web/CKG-43.jpg"
+      },
+      {
+        "id": "CKG-44",
+        "title": "CKG-44: Monorail Passing Li Zi Ba Station",
+        "description": "A green-striped monorail sweeps past a colorful mosaic mural and a yellow-and-teal residential block, with a motion blur along the train.",
+        "w": 1500,
+        "h": 2000,
+        "uses": [
+          "Web",
+          "Social media"
+        ],
+        "original": "chongqing/originals/CKG-44.jpg",
+        "web": "chongqing/web/CKG-44.jpg"
       }
     ]
   }

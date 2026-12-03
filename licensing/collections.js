@@ -1,6 +1,17 @@
 // Licensing collections. Each collection lists its own photos; none are taken from the portfolio.
 window.LICENSING_COLLECTIONS = [
   {
+    "slug": "graphic-design",
+    "title": "Graphic Design",
+    "description": "Posters, travel graphics and other design work.",
+    "cover": {
+      "src": "licensing/covers/graphic-design.jpg",
+      "designed": true
+    },
+    "designed": true,
+    "photos": []
+  },
+  {
     "slug": "milwaukee",
     "title": "Milwaukee",
     "description": "Milwaukee, Wisconsin.",
@@ -1341,17 +1352,6 @@ window.LICENSING_COLLECTIONS = [
         "web": "milwaukee/web/MKE-95.jpg"
       }
     ]
-  },
-  {
-    "slug": "tokyo",
-    "title": "Tokyo",
-    "description": "Tokyo, Japan.",
-    "cover": {
-      "src": "licensing/covers/tokyo.jpg",
-      "designed": true
-    },
-    "designed": true,
-    "photos": []
   },
   {
     "slug": "chongqing",

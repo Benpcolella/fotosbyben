@@ -1,0 +1,30 @@
+[
+  {
+    "id": "GD-01",
+    "source": "319.jpg",
+    "title": "Chongqing: A Photographic Archive of the Future",
+    "description": "A night-time Chongqing poster with bold cream and red type over the glowing red towers and river skyline, with a vertical column of 重庆 characters down the right edge.",
+    "release_notes": [
+      "Skyline and towers are recognizable landmarks: confirm before use",
+      "Original design by Benedetto.jpeg; no third-party fonts confirmed"
+    ],
+    "resolution": [
+      1500,
+      2000
+    ]
+  },
+  {
+    "id": "GD-02",
+    "source": "320.jpg",
+    "title": "Chongqing: The Side Less Seen",
+    "description": "A daylight Chongqing poster on a pale background, with grey type, a large brush-style 重庆 watermark, and the Great Hall of the People rising in the foreground.",
+    "release_notes": [
+      "Great Hall of the People is a government landmark: confirm permission for commercial use",
+      "Original design by Benedetto.jpeg; no third-party fonts confirmed"
+    ],
+    "resolution": [
+      1500,
+      2000
+    ]
+  }
+]

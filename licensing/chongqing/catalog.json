@@ -522,5 +522,89 @@
       1125,
       1500
     ]
+  },
+  {
+    "id": "CKG-34",
+    "source": "308.jpg",
+    "title": "Riverside Stairs and Heritage Gate",
+    "description": "Aerial view of a stone gate and stairway between grey-tiled rooftops, with a cafe terrace and a Post Coffee storefront on the hillside.",
+    "release_notes": [
+      "Cafe and brand signage visible (Post Coffee, Beneunder): confirm before use",
+      "People on the stairs: confirm release if used prominently"
+    ],
+    "resolution": [
+      1125,
+      1500
+    ]
+  },
+  {
+    "id": "CKG-35",
+    "source": "309.jpg",
+    "title": "Monorail Through the Hillside Towers",
+    "description": "A white monorail curves between dense forest and a striped, painted residential block, with traffic and crowds on the avenue below.",
+    "release_notes": [
+      "Monorail and transit livery visible: confirm before use",
+      "Mural and building signage visible: confirm before use"
+    ],
+    "resolution": [
+      1125,
+      1500
+    ]
+  },
+  {
+    "id": "CKG-36",
+    "source": "310.jpg",
+    "title": "Tower and Bridge Over the River",
+    "description": "A tall glass tower rises above the river, with a multi-lane bridge and a train crossing the water at the foot of forested hills.",
+    "release_notes": [
+      "Tower and bank signage visible (Vanke, others): confirm before use",
+      "Building name not confirmed"
+    ],
+    "resolution": [
+      1501,
+      2000
+    ]
+  },
+  {
+    "id": "CKG-37",
+    "source": "311.jpg",
+    "title": "The Great Hall of the People",
+    "description": "The tiered, red-columned facade of the Great Hall of the People rises above wide stairs and a flagpole, with a red banner at the base.",
+    "release_notes": [
+      "Government landmark: confirm permission for commercial use",
+      "Banner text and guards visible: confirm before use"
+    ],
+    "resolution": [
+      1125,
+      1500
+    ]
+  },
+  {
+    "id": "CKG-38",
+    "source": "312.jpg",
+    "title": "Stairs Between Painted Walls",
+    "description": "Two women walk down a long stone stairway between white-tiled and turquoise scaffolded buildings, with a striped tarp at the lower left.",
+    "release_notes": [
+      "Two people visible: confirm release",
+      "Shop signage visible: confirm before use"
+    ],
+    "resolution": [
+      1500,
+      2000
+    ]
+  },
+  {
+    "id": "CKG-39",
+    "source": "313.jpg",
+    "title": "Gilded Eaves of the Temple",
+    "description": "Ornate, gilded eaves and carved timber brackets of a temple roof frame a glass tower behind, in soft, overcast light.",
+    "release_notes": [
+      "Temple name not confirmed",
+      "Office tower branding (OPEN) visible: confirm before use"
+    ],
+    "resolution": [
+      1125,
+      1500
+    ]
   }
 ]

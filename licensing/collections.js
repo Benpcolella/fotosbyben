@@ -1877,6 +1877,84 @@ window.LICENSING_COLLECTIONS = [
         ],
         "original": "chongqing/originals/CKG-33.jpg",
         "web": "chongqing/web/CKG-33.jpg"
+      },
+      {
+        "id": "CKG-34",
+        "title": "CKG-34: Riverside Stairs and Heritage Gate",
+        "description": "Aerial view of a stone gate and stairway between grey-tiled rooftops, with a cafe terrace and a Post Coffee storefront on the hillside.",
+        "w": 1125,
+        "h": 1500,
+        "uses": [
+          "Web",
+          "Social media"
+        ],
+        "original": "chongqing/originals/CKG-34.jpg",
+        "web": "chongqing/web/CKG-34.jpg"
+      },
+      {
+        "id": "CKG-35",
+        "title": "CKG-35: Monorail Through the Hillside Towers",
+        "description": "A white monorail curves between dense forest and a striped, painted residential block, with traffic and crowds on the avenue below.",
+        "w": 1125,
+        "h": 1500,
+        "uses": [
+          "Web",
+          "Social media"
+        ],
+        "original": "chongqing/originals/CKG-35.jpg",
+        "web": "chongqing/web/CKG-35.jpg"
+      },
+      {
+        "id": "CKG-36",
+        "title": "CKG-36: Tower and Bridge Over the River",
+        "description": "A tall glass tower rises above the river, with a multi-lane bridge and a train crossing the water at the foot of forested hills.",
+        "w": 1501,
+        "h": 2000,
+        "uses": [
+          "Web",
+          "Social media"
+        ],
+        "original": "chongqing/originals/CKG-36.jpg",
+        "web": "chongqing/web/CKG-36.jpg"
+      },
+      {
+        "id": "CKG-37",
+        "title": "CKG-37: The Great Hall of the People",
+        "description": "The tiered, red-columned facade of the Great Hall of the People rises above wide stairs and a flagpole, with a red banner at the base.",
+        "w": 1125,
+        "h": 1500,
+        "uses": [
+          "Web",
+          "Social media"
+        ],
+        "original": "chongqing/originals/CKG-37.jpg",
+        "web": "chongqing/web/CKG-37.jpg"
+      },
+      {
+        "id": "CKG-38",
+        "title": "CKG-38: Stairs Between Painted Walls",
+        "description": "Two women walk down a long stone stairway between white-tiled and turquoise scaffolded buildings, with a striped tarp at the lower left.",
+        "w": 1500,
+        "h": 2000,
+        "uses": [
+          "Web",
+          "Social media"
+        ],
+        "original": "chongqing/originals/CKG-38.jpg",
+        "web": "chongqing/web/CKG-38.jpg"
+      },
+      {
+        "id": "CKG-39",
+        "title": "CKG-39: Gilded Eaves of the Temple",
+        "description": "Ornate, gilded eaves and carved timber brackets of a temple roof frame a glass tower behind, in soft, overcast light.",
+        "w": 1125,
+        "h": 1500,
+        "uses": [
+          "Web",
+          "Social media"
+        ],
+        "original": "chongqing/originals/CKG-39.jpg",
+        "web": "chongqing/web/CKG-39.jpg"
       }
     ]
   }

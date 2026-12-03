@@ -1708,6 +1708,45 @@ window.LICENSING_COLLECTIONS = [
         ],
         "original": "chongqing/originals/CKG-20.jpg",
         "web": "chongqing/web/CKG-20.jpg"
+      },
+      {
+        "id": "CKG-21",
+        "title": "CKG-21: Lantern Pavilion Over the River",
+        "description": "A red-lit pavilion eave and hanging red lanterns frame a night view across the river toward a long bridge and a lit skyline.",
+        "w": 2000,
+        "h": 1125,
+        "uses": [
+          "Web",
+          "Social media"
+        ],
+        "original": "chongqing/originals/CKG-21.jpg",
+        "web": "chongqing/web/CKG-21.jpg"
+      },
+      {
+        "id": "CKG-22",
+        "title": "CKG-22: Red Cable-Stayed Bridge Through the Window",
+        "description": "A carved wooden window frames a red cable-stayed bridge rising above green hills, with tiled rooftops in the foreground.",
+        "w": 2000,
+        "h": 1333,
+        "uses": [
+          "Web",
+          "Social media"
+        ],
+        "original": "chongqing/originals/CKG-22.jpg",
+        "web": "chongqing/web/CKG-22.jpg"
+      },
+      {
+        "id": "CKG-23",
+        "title": "CKG-23: Night Skyline and Geometric Hall",
+        "description": "Illuminated towers with bright signage rise behind a faceted, glowing glass hall at night, shot from across the water.",
+        "w": 2000,
+        "h": 1333,
+        "uses": [
+          "Web",
+          "Social media"
+        ],
+        "original": "chongqing/originals/CKG-23.jpg",
+        "web": "chongqing/web/CKG-23.jpg"
       }
     ]
   }

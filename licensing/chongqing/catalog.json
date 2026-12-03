@@ -341,5 +341,46 @@
       2000,
       1125
     ]
+  },
+  {
+    "id": "CKG-21",
+    "source": "295.jpg",
+    "title": "Lantern Pavilion Over the River",
+    "description": "A red-lit pavilion eave and hanging red lanterns frame a night view across the river toward a long bridge and a lit skyline.",
+    "release_notes": [
+      "Pavilion and business signage visible: confirm before use",
+      "Bridge name not confirmed"
+    ],
+    "resolution": [
+      2000,
+      1125
+    ]
+  },
+  {
+    "id": "CKG-22",
+    "source": "296.jpg",
+    "title": "Red Cable-Stayed Bridge Through the Window",
+    "description": "A carved wooden window frames a red cable-stayed bridge rising above green hills, with tiled rooftops in the foreground.",
+    "release_notes": [
+      "Bridge and building names not confirmed"
+    ],
+    "resolution": [
+      2000,
+      1333
+    ]
+  },
+  {
+    "id": "CKG-23",
+    "source": "297.jpg",
+    "title": "Night Skyline and Geometric Hall",
+    "description": "Illuminated towers with bright signage rise behind a faceted, glowing glass hall at night, shot from across the water.",
+    "release_notes": [
+      "Bank and brand signage visible on towers: confirm before use",
+      "Venue name not confirmed"
+    ],
+    "resolution": [
+      2000,
+      1333
+    ]
   }
 ]

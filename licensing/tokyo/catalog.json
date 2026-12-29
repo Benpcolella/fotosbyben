@@ -66,5 +66,71 @@
       724,
       1086
     ]
+  },
+  {
+    "id": "TYO-06",
+    "source": "image-d80affed6010487fb0418d7599e30fb833",
+    "title": "Kadokura Izakaya Lanterns",
+    "description": "A row of red paper lanterns hangs above the Kadokura izakaya counter, where guests lean in from the street at night.",
+    "release_notes": [],
+    "resolution": [
+      724,
+      1086
+    ]
+  },
+  {
+    "id": "TYO-07",
+    "source": "image-c3fdbf48e09f8db2c57ea8773f229e61af",
+    "title": "Neon Storefronts Above the Yakitori Corner",
+    "description": "A corner building glows with stacked pink, teal and green neon, above a noodle shop and a sidewalk sign.",
+    "release_notes": [],
+    "resolution": [
+      1086,
+      724
+    ]
+  },
+  {
+    "id": "TYO-08",
+    "source": "image-0e039eaf86a5c2c1417ec3939e82c83421",
+    "title": "Ambulance at the Night Station",
+    "description": "An ambulance waits with its red lights on inside a lit station bay, as a figure crosses the dark street outside.",
+    "release_notes": [],
+    "resolution": [
+      768,
+      1024
+    ]
+  },
+  {
+    "id": "TYO-09",
+    "source": "image-1d2b2db0ee735ffa8d19075fcac6de737b",
+    "title": "Lantern-Lit Corner Bar at Dusk",
+    "description": "A lantern-lit fish bar sits on a corner beneath a blue neon real-estate sign, with a cyclist and pedestrians on the street.",
+    "release_notes": [],
+    "resolution": [
+      1182,
+      665
+    ]
+  },
+  {
+    "id": "TYO-10",
+    "source": "image-7e5479fae2dc518d8e0b8eba8829b37988",
+    "title": "Shinjuku Avenue in Motion",
+    "description": "A zoomed-blur view down a neon avenue, with a crowd crossing beneath a lit gateway sign.",
+    "release_notes": [],
+    "resolution": [
+      1586,
+      1982
+    ]
+  },
+  {
+    "id": "TYO-11",
+    "source": "image-c9f2038674c5e454e50d712cb917d76810",
+    "title": "Sky Tree at Dusk",
+    "description": "The Tokyo Skytree rises against a pink and blue dusk sky, its red-tipped mast lit above the steel lattice.",
+    "release_notes": [],
+    "resolution": [
+      1500,
+      2000
+    ]
   }
 ]

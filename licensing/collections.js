@@ -70,6 +70,80 @@ window.LICENSING_COLLECTIONS = [
         ],
         "original": "tokyo/originals/TYO-05.jpg",
         "web": "tokyo/web/TYO-05.jpg"
+      },
+      {
+        "id": "TYO-06",
+        "title": "TYO-06: Kadokura Izakaya Lanterns",
+        "description": "A row of red paper lanterns hangs above the Kadokura izakaya counter, where guests lean in from the street at night.",
+        "w": 724,
+        "h": 1086,
+        "uses": [
+          "Web (small)"
+        ],
+        "original": "tokyo/originals/TYO-06.jpg",
+        "web": "tokyo/web/TYO-06.jpg"
+      },
+      {
+        "id": "TYO-07",
+        "title": "TYO-07: Neon Storefronts Above the Yakitori Corner",
+        "description": "A corner building glows with stacked pink, teal and green neon, above a noodle shop and a sidewalk sign.",
+        "w": 1086,
+        "h": 724,
+        "uses": [
+          "Web (small)"
+        ],
+        "original": "tokyo/originals/TYO-07.jpg",
+        "web": "tokyo/web/TYO-07.jpg"
+      },
+      {
+        "id": "TYO-08",
+        "title": "TYO-08: Ambulance at the Night Station",
+        "description": "An ambulance waits with its red lights on inside a lit station bay, as a figure crosses the dark street outside.",
+        "w": 768,
+        "h": 1024,
+        "uses": [
+          "Web (small)"
+        ],
+        "original": "tokyo/originals/TYO-08.jpg",
+        "web": "tokyo/web/TYO-08.jpg"
+      },
+      {
+        "id": "TYO-09",
+        "title": "TYO-09: Lantern-Lit Corner Bar at Dusk",
+        "description": "A lantern-lit fish bar sits on a corner beneath a blue neon real-estate sign, with a cyclist and pedestrians on the street.",
+        "w": 1182,
+        "h": 665,
+        "uses": [
+          "Web (small)"
+        ],
+        "original": "tokyo/originals/TYO-09.jpg",
+        "web": "tokyo/web/TYO-09.jpg"
+      },
+      {
+        "id": "TYO-10",
+        "title": "TYO-10: Shinjuku Avenue in Motion",
+        "description": "A zoomed-blur view down a neon avenue, with a crowd crossing beneath a lit gateway sign.",
+        "w": 1586,
+        "h": 1982,
+        "uses": [
+          "Web",
+          "Social media"
+        ],
+        "original": "tokyo/originals/TYO-10.jpg",
+        "web": "tokyo/web/TYO-10.jpg"
+      },
+      {
+        "id": "TYO-11",
+        "title": "TYO-11: Sky Tree at Dusk",
+        "description": "The Tokyo Skytree rises against a pink and blue dusk sky, its red-tipped mast lit above the steel lattice.",
+        "w": 1500,
+        "h": 2000,
+        "uses": [
+          "Web",
+          "Social media"
+        ],
+        "original": "tokyo/originals/TYO-11.jpg",
+        "web": "tokyo/web/TYO-11.jpg"
       }
     ]
   },

@@ -3,9 +3,9 @@
     "id": "TYO-01",
     "source": "323.jpg",
     "title": "Yodobashi Camera at Night",
-    "description": "The Yodobashi Camera corner building glows red and white at night, with its tall vertical neon signs and the store front lit below.",
+    "description": "The Yodobashi Camera corner building glows red and white at night, its tall vertical neon signs lit above the storefront.",
     "release_notes": [
-      "Store and brand signage (Yodobashi, Canon, Bravia, Sony): confirm before use"
+      "Store and brand signage (Yodobashi, Canon, Bravia): confirm before use"
     ],
     "resolution": [
       724,
@@ -16,9 +16,9 @@
     "id": "TYO-02",
     "source": "324.jpg",
     "title": "Shibuya Crossing in the Rain",
-    "description": "Umbrellas fill the Shibuya crossing in heavy rain, beneath a wall of illuminated billboards for Starbucks, IKEA and Rakuten.",
+    "description": "Umbrellas fill the Shibuya crossing in heavy rain, beneath billboards for IKEA, Starbucks and Rakuten.",
     "release_notes": [
-      "Brand signage visible throughout (IKEA, Starbucks, Rakuten, Hisamitsu, others): confirm before use",
+      "Brand signage visible (IKEA, Starbucks, Rakuten, Hisamitsu): confirm before use",
       "Crowd visible: confirm release if used prominently"
     ],
     "resolution": [
@@ -29,11 +29,11 @@
   {
     "id": "TYO-03",
     "source": "325.jpg",
-    "title": "Clear Umbrellas at the Crossing",
-    "description": "A pedestrian holds a clear umbrella at the edge of the crossing, with a glowing Coca-Cola sign and billboards for Starbucks and ITSCOM above.",
+    "title": "Clear Umbrella at the Crossing",
+    "description": "A pedestrian holds a clear umbrella at the edge of the crossing, with a glowing Coca-Cola sign and billboards above.",
     "release_notes": [
-      "Brand signage visible (Coca-Cola, ITSCOM, Starbucks, IKEA): confirm before use",
-      "Pedestrians visible: confirm release if used prominently"
+      "Brand signage (Coca-Cola, ITSCOM, Starbucks): confirm before use",
+      "Pedestrians visible: confirm release if prominent"
     ],
     "resolution": [
       724,
@@ -43,8 +43,8 @@
   {
     "id": "TYO-04",
     "source": "326.jpg",
-    "title": "Rainbow Bridge and Tokyo Tower at Dusk",
-    "description": "The white arches of the Rainbow Bridge glow over the bay, with Tokyo Tower lit in red behind, while light trails streak down the road in the foreground.",
+    "title": "Rainbow Bridge at Dusk",
+    "description": "The white arches of the Rainbow Bridge glow over the bay, with Tokyo Tower lit red behind and light trails on the road below.",
     "release_notes": [
       "Rainbow Bridge and Tokyo Tower are landmarks: confirm permission for commercial use"
     ],
@@ -57,10 +57,10 @@
     "id": "TYO-05",
     "source": "327.jpg",
     "title": "Wet Alley of Neon Signs",
-    "description": "A lone figure walks a rain-slick alley lined with glowing signs, with reflections of red and pink neon on the wet pavement.",
+    "description": "A lone figure walks a rain-slick alley lined with glowing signs, red and pink neon reflected on the pavement.",
     "release_notes": [
       "Person visible: confirm release",
-      "Shop and restaurant signage visible: confirm before use"
+      "Shop and restaurant signage: confirm before use"
     ],
     "resolution": [
       724,
@@ -69,57 +69,70 @@
   },
   {
     "id": "TYO-06",
-    "source": "image-d80affed6010487fb0418d7599e30fb833",
-    "title": "Kadokura Izakaya Lanterns",
-    "description": "A row of red paper lanterns hangs above the Kadokura izakaya counter, where guests lean in from the street at night.",
-    "release_notes": [],
-    "resolution": [
-      724,
-      1086
-    ]
-  },
-  {
-    "id": "TYO-07",
     "source": "image-c3fdbf48e09f8db2c57ea8773f229e61af",
-    "title": "Neon Storefronts Above the Yakitori Corner",
-    "description": "A corner building glows with stacked pink, teal and green neon, above a noodle shop and a sidewalk sign.",
-    "release_notes": [],
+    "title": "Kadokura Izakaya Lanterns",
+    "description": "Red paper lanterns hang above the Kadokura izakaya counter, where guests lean in from the street at night.",
+    "release_notes": [
+      "Restaurant signage (Kadokura): confirm before use",
+      "People visible: confirm release"
+    ],
     "resolution": [
       1086,
       724
     ]
   },
   {
-    "id": "TYO-08",
+    "id": "TYO-07",
     "source": "image-0e039eaf86a5c2c1417ec3939e82c83421",
-    "title": "Ambulance at the Night Station",
-    "description": "An ambulance waits with its red lights on inside a lit station bay, as a figure crosses the dark street outside.",
-    "release_notes": [],
+    "title": "Neon Storefronts Above the Yakitori Corner",
+    "description": "A corner building glows with stacked pink, teal and green neon above a noodle shop and a sidewalk sign.",
+    "release_notes": [
+      "Shop signage: confirm before use"
+    ],
     "resolution": [
       768,
       1024
     ]
   },
   {
-    "id": "TYO-09",
+    "id": "TYO-08",
     "source": "image-1d2b2db0ee735ffa8d19075fcac6de737b",
-    "title": "Lantern-Lit Corner Bar at Dusk",
-    "description": "A lantern-lit fish bar sits on a corner beneath a blue neon real-estate sign, with a cyclist and pedestrians on the street.",
-    "release_notes": [],
+    "title": "Ambulance at the Night Station",
+    "description": "An ambulance waits with its red lights on inside a lit station bay, as a figure crosses the dark street outside.",
+    "release_notes": [
+      "Ambulance and facility: confirm permission before use"
+    ],
     "resolution": [
       1182,
       665
     ]
   },
   {
-    "id": "TYO-10",
+    "id": "TYO-09",
     "source": "image-7e5479fae2dc518d8e0b8eba8829b37988",
-    "title": "Shinjuku Avenue in Motion",
-    "description": "A zoomed-blur view down a neon avenue, with a crowd crossing beneath a lit gateway sign.",
-    "release_notes": [],
+    "title": "Lantern-Lit Corner Bar at Dusk",
+    "description": "A lantern-lit fish bar sits on a corner beneath a blue neon real-estate sign, with a cyclist and pedestrians on the street.",
+    "release_notes": [
+      "Business signage visible: confirm before use",
+      "Pedestrians visible: confirm release"
+    ],
     "resolution": [
       1586,
       1982
+    ]
+  },
+  {
+    "id": "TYO-10",
+    "source": "image-d80affed6010487fb0418d7599e30fb833",
+    "title": "Shinjuku Avenue in Motion",
+    "description": "A zoomed-blur view down a neon avenue, with a crowd crossing beneath a lit gateway sign.",
+    "release_notes": [
+      "Signage visible throughout: confirm before use",
+      "Crowd visible: confirm release if prominent"
+    ],
+    "resolution": [
+      724,
+      1086
     ]
   },
   {
@@ -127,10 +140,801 @@
     "source": "image-c9f2038674c5e454e50d712cb917d76810",
     "title": "Sky Tree at Dusk",
     "description": "The Tokyo Skytree rises against a pink and blue dusk sky, its red-tipped mast lit above the steel lattice.",
-    "release_notes": [],
+    "release_notes": [
+      "Skytree is a landmark: confirm permission for commercial use"
+    ],
     "resolution": [
       1500,
       2000
+    ]
+  },
+  {
+    "id": "TYO-12",
+    "source": "328.jpg",
+    "title": "Akihabara Shopfront with Classic Coupe",
+    "description": "A black classic coupe is parked in front of a Pokémon card and coin-locker storefront, with pedestrians on the sidewalk.",
+    "release_notes": [
+      "Brand signage (Pokémon, Miwa Denki): confirm before use",
+      "Pedestrians visible: confirm release if prominent"
+    ],
+    "resolution": [
+      1086,
+      724
+    ]
+  },
+  {
+    "id": "TYO-13",
+    "source": "329.jpg",
+    "title": "Romance Street Arch at Night",
+    "description": "A lit arch marks Romance Street, with a FamilyMart and a pharmacy on the corner and pedestrians crossing below.",
+    "release_notes": [
+      "Brand signage (FamilyMart, Manseido): confirm before use"
+    ],
+    "resolution": [
+      1086,
+      724
+    ]
+  },
+  {
+    "id": "TYO-14",
+    "source": "330.jpg",
+    "title": "White Porsche in Motion",
+    "description": "A white Porsche 911 rolls through a city intersection, shot with a slow pan that blurs the towers behind.",
+    "release_notes": [
+      "Vehicle branding: confirm before use"
+    ],
+    "resolution": [
+      724,
+      1086
+    ]
+  },
+  {
+    "id": "TYO-15",
+    "source": "331.jpg",
+    "title": "Lanterns and Rain in the Alley",
+    "description": "Red-lit lanterns line a rainy street of food stalls, with a woman under a clear umbrella beside the glowing storefronts.",
+    "release_notes": [
+      "Pedestrian visible: confirm release",
+      "Restaurant signage: confirm before use"
+    ],
+    "resolution": [
+      724,
+      1086
+    ]
+  },
+  {
+    "id": "TYO-16",
+    "source": "332.jpg",
+    "title": "White Sports Coupe in Shibuya",
+    "description": "A white sports coupe with underglow lights sits at the curb while people gather on the sidewalk.",
+    "release_notes": [
+      "Vehicle and tuning details: confirm before use",
+      "Pedestrians visible: confirm release"
+    ],
+    "resolution": [
+      724,
+      1086
+    ]
+  },
+  {
+    "id": "TYO-17",
+    "source": "333.jpg",
+    "title": "Sensō-ji Pagoda and Sky Tree at Dusk",
+    "description": "The five-story pagoda of Sensō-ji rises in front of the Tokyo Skytree at dusk, with a pink-blue sky and rooftop lights below.",
+    "release_notes": [
+      "Temple and landmark: confirm permission for commercial use"
+    ],
+    "resolution": [
+      724,
+      1086
+    ]
+  },
+  {
+    "id": "TYO-18",
+    "source": "334.jpg",
+    "title": "Karaoke Platform at Night",
+    "description": "Two commuters wait on a station platform beneath bright karaoke and shop signs, under long fluorescent lights.",
+    "release_notes": [
+      "Brand signage (Big Echo, karaoke chains): confirm before use",
+      "People visible: confirm release"
+    ],
+    "resolution": [
+      1086,
+      724
+    ]
+  },
+  {
+    "id": "TYO-19",
+    "source": "335.jpg",
+    "title": "Ameyoko Yokocho at Night",
+    "description": "A corner izakaya glows with lanterns and signs under an elevated rail line, as people pass the open front.",
+    "release_notes": [
+      "Restaurant signage: confirm before use",
+      "Pedestrians visible: confirm release"
+    ],
+    "resolution": [
+      1086,
+      724
+    ]
+  },
+  {
+    "id": "TYO-20",
+    "source": "336.jpg",
+    "title": "Kirin Lanterns Over the Alley",
+    "description": "Glowing KIRIN lanterns line a narrow alley of yakitori stalls, with a red lantern in the foreground and a blurred crowd.",
+    "release_notes": [
+      "Brand lanterns (Kirin): confirm before use",
+      "People visible: confirm release"
+    ],
+    "resolution": [
+      1086,
+      724
+    ]
+  },
+  {
+    "id": "TYO-21",
+    "source": "337.jpg",
+    "title": "Shibuya Station Gates",
+    "description": "Commuters pass through ticket gates beneath departure boards at Shibuya Station, with the station clock above.",
+    "release_notes": [
+      "Station and transit signage: confirm before use",
+      "People visible: confirm release"
+    ],
+    "resolution": [
+      1086,
+      724
+    ]
+  },
+  {
+    "id": "TYO-22",
+    "source": "338.jpg",
+    "title": "Glass Block Facade and Hermès Window",
+    "description": "A glowing glass-block facade frames a boutique entrance, with a shopper in silhouette and a mannequin in the window.",
+    "release_notes": [
+      "Brand (Hermès, Kith) signage: confirm before use",
+      "People visible: confirm release"
+    ],
+    "resolution": [
+      1586,
+      1982
+    ]
+  },
+  {
+    "id": "TYO-23",
+    "source": "339.jpg",
+    "title": "Mirrored Facade Above the Crossing",
+    "description": "A faceted mirror facade reflects a crowd, with a view through to a lit Dior store across the square.",
+    "release_notes": [
+      "Brand (Dior) signage: confirm before use",
+      "People visible: confirm release"
+    ],
+    "resolution": [
+      724,
+      1086
+    ]
+  },
+  {
+    "id": "TYO-24",
+    "source": "340.jpg",
+    "title": "Red Bull Mini at Yamazaki",
+    "description": "A silver and blue Mini with an oversized Red Bull can on its roof passes a Yamazaki convenience store at dusk.",
+    "release_notes": [
+      "Brand livery (Red Bull, Yamazaki): confirm before use",
+      "Driver visible: confirm release"
+    ],
+    "resolution": [
+      1586,
+      1982
+    ]
+  },
+  {
+    "id": "TYO-25",
+    "source": "341.jpg",
+    "title": "Koi in Teal Water",
+    "description": "Orange, white and red koi swim in dark teal water, shot from above with ripples across the surface.",
+    "release_notes": [],
+    "resolution": [
+      724,
+      1086
+    ]
+  },
+  {
+    "id": "TYO-26",
+    "source": "342.jpg",
+    "title": "Kaminarimon Gate with Two Women",
+    "description": "Two women in white stroll beneath the red Kaminarimon gate, its lanterns glowing in the lamplight.",
+    "release_notes": [
+      "Temple landmark: confirm permission for commercial use",
+      "People visible: confirm release"
+    ],
+    "resolution": [
+      724,
+      1086
+    ]
+  },
+  {
+    "id": "TYO-27",
+    "source": "343.jpg",
+    "title": "Kanda Myōjin Gate",
+    "description": "The red Kanda Myōjin gate with its green-tiled roof stands over a plaza, with a skateboarder and a woman walking past.",
+    "release_notes": [
+      "Shrine landmark: confirm permission for commercial use",
+      "People visible: confirm release"
+    ],
+    "resolution": [
+      725,
+      1086
+    ]
+  },
+  {
+    "id": "TYO-28",
+    "source": "344.jpg",
+    "title": "Five-Story Pagoda Against the Sky",
+    "description": "Sensō-ji's red five-story pagoda rises with a golden spire against a pale blue sky, framed by tiled roofs below.",
+    "release_notes": [
+      "Temple landmark: confirm permission for commercial use"
+    ],
+    "resolution": [
+      1333,
+      2000
+    ]
+  },
+  {
+    "id": "TYO-29",
+    "source": "345.jpg",
+    "title": "Worshippers Beneath the Bell",
+    "description": "Worshippers pray at the railing of Sensō-ji, with the Skytree framed beyond the hanging bell.",
+    "release_notes": [
+      "Temple and landmark: confirm permission for commercial use",
+      "People visible: confirm release"
+    ],
+    "resolution": [
+      724,
+      1086
+    ]
+  },
+  {
+    "id": "TYO-30",
+    "source": "346.jpg",
+    "title": "Hōzōmon Gate with a Passing Cyclist",
+    "description": "A woman in a blue kimono and a cyclist pass the stone steps of Sensō-ji's gate.",
+    "release_notes": [
+      "Temple landmark: confirm permission for commercial use",
+      "People visible: confirm release"
+    ],
+    "resolution": [
+      792,
+      990
+    ]
+  },
+  {
+    "id": "TYO-31",
+    "source": "347.jpg",
+    "title": "Kanda Myōjin Main Hall",
+    "description": "The ornate main hall of Kanda Myōjin, with carved gables and gold details, is framed by trimmed trees and a white apartment block.",
+    "release_notes": [
+      "Shrine landmark: confirm permission for commercial use",
+      "People visible: confirm release"
+    ],
+    "resolution": [
+      724,
+      1086
+    ]
+  },
+  {
+    "id": "TYO-32",
+    "source": "348.jpg",
+    "title": "Pagoda and Vending Machines",
+    "description": "Sensō-ji's red pagoda rises over a row of yellow vending machines, with two women in kimono standing beside them.",
+    "release_notes": [
+      "Temple landmark: confirm permission for commercial use",
+      "Vending machine branding: confirm before use"
+    ],
+    "resolution": [
+      724,
+      1086
+    ]
+  },
+  {
+    "id": "TYO-33",
+    "source": "349.jpg",
+    "title": "Skytree Through the Temple Eaves",
+    "description": "Red eaves of a temple frame the Tokyo Skytree in the distance, with a hanging bell at left.",
+    "release_notes": [
+      "Skytree and temple landmark: confirm permission for commercial use"
+    ],
+    "resolution": [
+      724,
+      1086
+    ]
+  },
+  {
+    "id": "TYO-34",
+    "source": "350.jpg",
+    "title": "Kanda Myōjin Torii",
+    "description": "A green-roofed torii gate stands above the Kanda Myōjin approach, with a crowd crossing the street below.",
+    "release_notes": [
+      "Shrine landmark: confirm permission for commercial use",
+      "Pedestrians visible: confirm release"
+    ],
+    "resolution": [
+      768,
+      1024
+    ]
+  },
+  {
+    "id": "TYO-35",
+    "source": "351.jpg",
+    "title": "Kanda Myōjin Gate and Kimono",
+    "description": "A woman in a white-and-blue kimono walks toward the red Kanda Myōjin gate beneath a parasol.",
+    "release_notes": [
+      "Shrine landmark: confirm permission for commercial use",
+      "Person visible: confirm release"
+    ],
+    "resolution": [
+      724,
+      1086
+    ]
+  },
+  {
+    "id": "TYO-36",
+    "source": "352.jpg",
+    "title": "Kanda Myōjin Hall in Summer",
+    "description": "The gold-trimmed main hall of Kanda Myōjin sits under bright summer sky, with people walking the stone path.",
+    "release_notes": [
+      "Shrine landmark: confirm permission for commercial use",
+      "People visible: confirm release"
+    ],
+    "resolution": [
+      724,
+      1086
+    ]
+  },
+  {
+    "id": "TYO-37",
+    "source": "353.jpg",
+    "title": "Carved Eaves Against Blue Sky",
+    "description": "Wooden eaves with gold and bronze carving stand against a pale blue sky, shot from below.",
+    "release_notes": [
+      "Shrine landmark: confirm permission for commercial use"
+    ],
+    "resolution": [
+      724,
+      1086
+    ]
+  },
+  {
+    "id": "TYO-38",
+    "source": "354.jpg",
+    "title": "Green-Roofed Shrine and Scooter Rider",
+    "description": "A scooter rider passes a green-roofed shrine hall beneath a large ginkgo tree, with a black torii gate at left.",
+    "release_notes": [
+      "Shrine landmark: confirm permission for commercial use",
+      "Person visible (helmet): confirm release"
+    ],
+    "resolution": [
+      724,
+      1086
+    ]
+  },
+  {
+    "id": "TYO-39",
+    "source": "355.jpg",
+    "title": "Red Parasol in the Tunnel",
+    "description": "Two women in patterned kimono stand beneath a glowing white parasol, framed by a motion-blurred red tunnel.",
+    "release_notes": [
+      "People visible: confirm release"
+    ],
+    "resolution": [
+      724,
+      1086
+    ]
+  },
+  {
+    "id": "TYO-40",
+    "source": "356.jpg",
+    "title": "Meiji Shrine Walkers",
+    "description": "A couple shares a white umbrella as they cross the open courtyard of Meiji Shrine, beneath dense trees.",
+    "release_notes": [
+      "Shrine landmark: confirm permission for commercial use",
+      "People visible: confirm release"
+    ],
+    "resolution": [
+      792,
+      990
+    ]
+  },
+  {
+    "id": "TYO-41",
+    "source": "357.jpg",
+    "title": "Hello Kitty Kimono Girls",
+    "description": "Two women in floral kimono stand in front of a giant Sanrio Hello Kitty sign.",
+    "release_notes": [
+      "Sanrio branding: confirm before use",
+      "People visible: confirm release"
+    ],
+    "resolution": [
+      724,
+      1086
+    ]
+  },
+  {
+    "id": "TYO-42",
+    "source": "358.jpg",
+    "title": "Bay Skyline at Sunset",
+    "description": "Two women watch the sun set over the bay, with a bridge and high-rise towers across the water.",
+    "release_notes": [
+      "Two people visible: confirm release"
+    ],
+    "resolution": [
+      1086,
+      724
+    ]
+  },
+  {
+    "id": "TYO-43",
+    "source": "359.jpg",
+    "title": "Green-Roofed Gate and Ema Plaques",
+    "description": "A green-roofed shrine gate stands behind wooden ema prayer plaques, with a stone lantern and figures on the steps.",
+    "release_notes": [
+      "Shrine landmark: confirm permission for commercial use",
+      "People visible: confirm release"
+    ],
+    "resolution": [
+      1086,
+      724
+    ]
+  },
+  {
+    "id": "TYO-44",
+    "source": "360.jpg",
+    "title": "Gorilla Glasses Shop",
+    "description": "A giant gorilla statue holding a red car and a cigar sits on the roof of an optician's storefront.",
+    "release_notes": [
+      "Shop name (Megane Store) and statue: confirm before use"
+    ],
+    "resolution": [
+      768,
+      1024
+    ]
+  },
+  {
+    "id": "TYO-45",
+    "source": "361.jpg",
+    "title": "Green Terraces and Trains",
+    "description": "A tower of green-planted terraces rises beside an elevated rail line and a plaza where pedestrians cross.",
+    "release_notes": [
+      "Building name not confirmed"
+    ],
+    "resolution": [
+      724,
+      1086
+    ]
+  },
+  {
+    "id": "TYO-46",
+    "source": "362.jpg",
+    "title": "Train Over the Canal",
+    "description": "A yellow-and-green commuter train crosses a steel bridge above a canal lined with old houses.",
+    "release_notes": [
+      "Rail livery visible: confirm before use"
+    ],
+    "resolution": [
+      360,
+      540
+    ]
+  },
+  {
+    "id": "TYO-47",
+    "source": "363.jpg",
+    "title": "MOVIX Colour Facade",
+    "description": "A striped metal facade with bright painted lettering for MOVIX sits beside red balconies and passing commuters.",
+    "release_notes": [
+      "MOVIX branding: confirm before use",
+      "People visible: confirm release"
+    ],
+    "resolution": [
+      540,
+      360
+    ]
+  },
+  {
+    "id": "TYO-48",
+    "source": "364.jpg",
+    "title": "Ema Wishes in the Pool",
+    "description": "Rows of wooden ema plaques marked with 合格 (passing) hang above still water with warm reflections.",
+    "release_notes": [
+      "Shrine objects: confirm permission before use"
+    ],
+    "resolution": [
+      724,
+      1086
+    ]
+  },
+  {
+    "id": "TYO-49",
+    "source": "365.jpg",
+    "title": "Metallic Ribbed Facade",
+    "description": "A tall, curved facade of ribbed metal panels rises above a planted lawn and a small concrete entrance.",
+    "release_notes": [
+      "Building name not confirmed"
+    ],
+    "resolution": [
+      724,
+      1086
+    ]
+  },
+  {
+    "id": "TYO-50",
+    "source": "366.jpg",
+    "title": "Fish House Oyster Bar",
+    "description": "A white geometric tower with round orange windows stands above a Fish House oyster bar at dusk.",
+    "release_notes": [
+      "Restaurant signage: confirm before use"
+    ],
+    "resolution": [
+      724,
+      1086
+    ]
+  },
+  {
+    "id": "TYO-51",
+    "source": "367.jpg",
+    "title": "Round Windows Close-Up",
+    "description": "Close view of a white tiled facade with round orange and black portholes and polished chrome struts.",
+    "release_notes": [
+      "Building name not confirmed"
+    ],
+    "resolution": [
+      724,
+      1086
+    ]
+  },
+  {
+    "id": "TYO-52",
+    "source": "368.jpg",
+    "title": "Red Torii Path by the Pond",
+    "description": "Red torii gates line a path through lush greenery toward a small vermilion shrine beside a canal.",
+    "release_notes": [
+      "Shrine landmark: confirm permission for commercial use"
+    ],
+    "resolution": [
+      1086,
+      724
+    ]
+  },
+  {
+    "id": "TYO-53",
+    "source": "369.jpg",
+    "title": "Curved Stadium Roof",
+    "description": "The curved roof of a stadium catches warm evening light above a row of tall flagpoles and trees.",
+    "release_notes": [
+      "Stadium name not confirmed: confirm before use"
+    ],
+    "resolution": [
+      1333,
+      2000
+    ]
+  },
+  {
+    "id": "TYO-54",
+    "source": "370.jpg",
+    "title": "Tokyo Tower Down the Avenue",
+    "description": "Tokyo Tower rises at the end of a busy avenue, framed by glass towers and commuter trains in the foreground.",
+    "release_notes": [
+      "Tower is a landmark: confirm permission for commercial use",
+      "Signage visible: confirm before use"
+    ],
+    "resolution": [
+      724,
+      1086
+    ]
+  },
+  {
+    "id": "TYO-55",
+    "source": "371.jpg",
+    "title": "Big Beat Corner",
+    "description": "A silver corner building with round signs and Big Beat arcade signage, with pedestrians crossing at the intersection.",
+    "release_notes": [
+      "Brand signage (Big Beat): confirm before use",
+      "Pedestrians visible: confirm release"
+    ],
+    "resolution": [
+      724,
+      1086
+    ]
+  },
+  {
+    "id": "TYO-56",
+    "source": "372.jpg",
+    "title": "Skytree Down the Street",
+    "description": "The Skytree rises above a row of low-rise buildings and a rooftop sign, seen down a narrow street.",
+    "release_notes": [
+      "Skytree is a landmark: confirm permission for commercial use"
+    ],
+    "resolution": [
+      724,
+      1086
+    ]
+  },
+  {
+    "id": "TYO-57",
+    "source": "373.jpg",
+    "title": "Station Exit Sign",
+    "description": "A blue Asakusa exit sign and a row of commuters wait beside a tiled station entrance.",
+    "release_notes": [
+      "Station signage: confirm before use",
+      "People visible: confirm release"
+    ],
+    "resolution": [
+      792,
+      990
+    ]
+  },
+  {
+    "id": "TYO-58",
+    "source": "374.jpg",
+    "title": "Skytree Above the Rox-36 Sign",
+    "description": "The Skytree stands behind the Rox-36 sign and neighboring signs, with a rail overpass on the street.",
+    "release_notes": [
+      "Brand signage (ROX-36): confirm before use"
+    ],
+    "resolution": [
+      724,
+      1086
+    ]
+  },
+  {
+    "id": "TYO-59",
+    "source": "375.jpg",
+    "title": "Train at the Railway Crossing",
+    "description": "A green commuter train blurs past a crossing gate as people wait under the overhead wires.",
+    "release_notes": [
+      "Rail livery: confirm before use",
+      "People visible: confirm release"
+    ],
+    "resolution": [
+      724,
+      1086
+    ]
+  },
+  {
+    "id": "TYO-60",
+    "source": "376.jpg",
+    "title": "Skytree in the Alley Haze",
+    "description": "The Skytree fades into haze at the end of a narrow alley lined with lanterns and signs.",
+    "release_notes": [
+      "Skytree is a landmark: confirm permission for commercial use",
+      "Signage visible: confirm before use"
+    ],
+    "resolution": [
+      724,
+      1086
+    ]
+  },
+  {
+    "id": "TYO-61",
+    "source": "377.jpg",
+    "title": "Taxi and Cyclist by the Skytree",
+    "description": "A yellow taxi and a cyclist pass a crosswalk on a narrow street, with the Skytree rising behind them.",
+    "release_notes": [
+      "Taxi livery: confirm before use",
+      "People visible: confirm release"
+    ],
+    "resolution": [
+      724,
+      1086
+    ]
+  },
+  {
+    "id": "TYO-62",
+    "source": "378.jpg",
+    "title": "Dark Alley with Umbrella",
+    "description": "A lone figure with a white umbrella walks through a shadowed alley, toward red lanterns and a restaurant sign.",
+    "release_notes": [
+      "Person visible: confirm release",
+      "Restaurant signage: confirm before use"
+    ],
+    "resolution": [
+      724,
+      1086
+    ]
+  },
+  {
+    "id": "TYO-63",
+    "source": "379.jpg",
+    "title": "Station Exit Overlook",
+    "description": "Through a dark station opening, pedestrians cross beneath a row of apartment buildings and a bank sign.",
+    "release_notes": [
+      "Bank and station signage: confirm before use",
+      "People visible: confirm release"
+    ],
+    "resolution": [
+      792,
+      990
+    ]
+  },
+  {
+    "id": "TYO-64",
+    "source": "380.jpg",
+    "title": "Atrium Cafe from Above",
+    "description": "A glass atrium with spiral walkways and a round cafe balcony, seen from a high overlook with diners below.",
+    "release_notes": [
+      "Building name not confirmed",
+      "Diners visible: confirm release if prominent"
+    ],
+    "resolution": [
+      724,
+      1086
+    ]
+  },
+  {
+    "id": "TYO-65",
+    "source": "381.jpg",
+    "title": "Atrium Cafe Rings",
+    "description": "A ringed cafe balcony hangs inside a glass atrium, with diners at tables along the curved walkway.",
+    "release_notes": [
+      "Building name not confirmed",
+      "Diners visible: confirm release"
+    ],
+    "resolution": [
+      724,
+      1086
+    ]
+  },
+  {
+    "id": "TYO-66",
+    "source": "382.jpg",
+    "title": "Meiji Shrine Gate in the Rain",
+    "description": "Wet stone and dark timber roofs of Meiji Shrine glisten in the rain, with a figure under an umbrella crossing the courtyard.",
+    "release_notes": [
+      "Shrine landmark: confirm permission for commercial use",
+      "Person visible: confirm release"
+    ],
+    "resolution": [
+      1585,
+      1982
+    ]
+  },
+  {
+    "id": "TYO-67",
+    "source": "383.jpg",
+    "title": "Meiji Shrine Hall in the Rain",
+    "description": "Dark timber halls of Meiji Shrine rise above a wet courtyard, with three people crossing under umbrellas.",
+    "release_notes": [
+      "Shrine landmark: confirm permission for commercial use",
+      "People visible: confirm release"
+    ],
+    "resolution": [
+      1586,
+      1982
+    ]
+  },
+  {
+    "id": "TYO-68",
+    "source": "384.jpg",
+    "title": "Porsche at the Torii",
+    "description": "A silver Porsche Panamera parks before a grey torii gate at the edge of a shaded shrine path.",
+    "release_notes": [
+      "Vehicle branding (Porsche): confirm before use",
+      "Shrine landmark: confirm permission for commercial use"
+    ],
+    "resolution": [
+      724,
+      1086
+    ]
+  },
+  {
+    "id": "TYO-69",
+    "source": "385.jpg",
+    "title": "Red Torii Steps",
+    "description": "Red torii gates mark a path of rough stone steps climbing through green trees and bamboo.",
+    "release_notes": [
+      "Shrine landmark: confirm permission for commercial use"
+    ],
+    "resolution": [
+      724,
+      1086
     ]
   }
 ]

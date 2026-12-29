@@ -1,44 +1,6 @@
 // Licensing collections. Each collection lists its own photos; none are taken from the portfolio.
 window.LICENSING_COLLECTIONS = [
   {
-    "slug": "graphic-design",
-    "title": "Graphic Design",
-    "description": "Posters, travel graphics and other design work.",
-    "cover": {
-      "src": "licensing/covers/graphic-design.jpg",
-      "designed": true
-    },
-    "designed": true,
-    "photos": [
-      {
-        "id": "GD-01",
-        "title": "GD-01: Chongqing: A Photographic Archive of the Future",
-        "description": "A night-time Chongqing poster with bold cream and red type over the glowing red towers and river skyline, with a vertical column of 重庆 characters down the right edge.",
-        "w": 1500,
-        "h": 2000,
-        "uses": [
-          "Web",
-          "Social media"
-        ],
-        "original": "graphic-design/originals/GD-01.jpg",
-        "web": "graphic-design/web/GD-01.jpg"
-      },
-      {
-        "id": "GD-02",
-        "title": "GD-02: Chongqing: The Side Less Seen",
-        "description": "A daylight Chongqing poster on a pale background, with grey type, a large brush-style 重庆 watermark, and the Great Hall of the People rising in the foreground.",
-        "w": 1500,
-        "h": 2000,
-        "uses": [
-          "Web",
-          "Social media"
-        ],
-        "original": "graphic-design/originals/GD-02.jpg",
-        "web": "graphic-design/web/GD-02.jpg"
-      }
-    ]
-  },
-  {
     "slug": "milwaukee",
     "title": "Milwaukee",
     "description": "Milwaukee, Wisconsin.",

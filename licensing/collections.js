@@ -9,7 +9,69 @@ window.LICENSING_COLLECTIONS = [
       "designed": true
     },
     "designed": true,
-    "photos": []
+    "photos": [
+      {
+        "id": "TYO-01",
+        "title": "TYO-01: Yodobashi Camera at Night",
+        "description": "The Yodobashi Camera corner building glows red and white at night, with its tall vertical neon signs and the store front lit below.",
+        "w": 724,
+        "h": 1086,
+        "uses": [
+          "Web (small)"
+        ],
+        "original": "tokyo/originals/TYO-01.jpg",
+        "web": "tokyo/web/TYO-01.jpg"
+      },
+      {
+        "id": "TYO-02",
+        "title": "TYO-02: Shibuya Crossing in the Rain",
+        "description": "Umbrellas fill the Shibuya crossing in heavy rain, beneath a wall of illuminated billboards for Starbucks, IKEA and Rakuten.",
+        "w": 1086,
+        "h": 724,
+        "uses": [
+          "Web (small)"
+        ],
+        "original": "tokyo/originals/TYO-02.jpg",
+        "web": "tokyo/web/TYO-02.jpg"
+      },
+      {
+        "id": "TYO-03",
+        "title": "TYO-03: Clear Umbrellas at the Crossing",
+        "description": "A pedestrian holds a clear umbrella at the edge of the crossing, with a glowing Coca-Cola sign and billboards for Starbucks and ITSCOM above.",
+        "w": 724,
+        "h": 1086,
+        "uses": [
+          "Web (small)"
+        ],
+        "original": "tokyo/originals/TYO-03.jpg",
+        "web": "tokyo/web/TYO-03.jpg"
+      },
+      {
+        "id": "TYO-04",
+        "title": "TYO-04: Rainbow Bridge and Tokyo Tower at Dusk",
+        "description": "The white arches of the Rainbow Bridge glow over the bay, with Tokyo Tower lit in red behind, while light trails streak down the road in the foreground.",
+        "w": 1586,
+        "h": 1982,
+        "uses": [
+          "Web",
+          "Social media"
+        ],
+        "original": "tokyo/originals/TYO-04.jpg",
+        "web": "tokyo/web/TYO-04.jpg"
+      },
+      {
+        "id": "TYO-05",
+        "title": "TYO-05: Wet Alley of Neon Signs",
+        "description": "A lone figure walks a rain-slick alley lined with glowing signs, with reflections of red and pink neon on the wet pavement.",
+        "w": 724,
+        "h": 1086,
+        "uses": [
+          "Web (small)"
+        ],
+        "original": "tokyo/originals/TYO-05.jpg",
+        "web": "tokyo/web/TYO-05.jpg"
+      }
+    ]
   },
   {
     "slug": "milwaukee",

@@ -1,0 +1,70 @@
+[
+  {
+    "id": "TYO-01",
+    "source": "323.jpg",
+    "title": "Yodobashi Camera at Night",
+    "description": "The Yodobashi Camera corner building glows red and white at night, with its tall vertical neon signs and the store front lit below.",
+    "release_notes": [
+      "Store and brand signage (Yodobashi, Canon, Bravia, Sony): confirm before use"
+    ],
+    "resolution": [
+      724,
+      1086
+    ]
+  },
+  {
+    "id": "TYO-02",
+    "source": "324.jpg",
+    "title": "Shibuya Crossing in the Rain",
+    "description": "Umbrellas fill the Shibuya crossing in heavy rain, beneath a wall of illuminated billboards for Starbucks, IKEA and Rakuten.",
+    "release_notes": [
+      "Brand signage visible throughout (IKEA, Starbucks, Rakuten, Hisamitsu, others): confirm before use",
+      "Crowd visible: confirm release if used prominently"
+    ],
+    "resolution": [
+      1086,
+      724
+    ]
+  },
+  {
+    "id": "TYO-03",
+    "source": "325.jpg",
+    "title": "Clear Umbrellas at the Crossing",
+    "description": "A pedestrian holds a clear umbrella at the edge of the crossing, with a glowing Coca-Cola sign and billboards for Starbucks and ITSCOM above.",
+    "release_notes": [
+      "Brand signage visible (Coca-Cola, ITSCOM, Starbucks, IKEA): confirm before use",
+      "Pedestrians visible: confirm release if used prominently"
+    ],
+    "resolution": [
+      724,
+      1086
+    ]
+  },
+  {
+    "id": "TYO-04",
+    "source": "326.jpg",
+    "title": "Rainbow Bridge and Tokyo Tower at Dusk",
+    "description": "The white arches of the Rainbow Bridge glow over the bay, with Tokyo Tower lit in red behind, while light trails streak down the road in the foreground.",
+    "release_notes": [
+      "Rainbow Bridge and Tokyo Tower are landmarks: confirm permission for commercial use"
+    ],
+    "resolution": [
+      1586,
+      1982
+    ]
+  },
+  {
+    "id": "TYO-05",
+    "source": "327.jpg",
+    "title": "Wet Alley of Neon Signs",
+    "description": "A lone figure walks a rain-slick alley lined with glowing signs, with reflections of red and pink neon on the wet pavement.",
+    "release_notes": [
+      "Person visible: confirm release",
+      "Shop and restaurant signage visible: confirm before use"
+    ],
+    "resolution": [
+      724,
+      1086
+    ]
+  }
+]

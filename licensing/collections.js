@@ -2788,66 +2788,6 @@ window.LICENSING_COLLECTIONS = [
         ],
         "original": "chongqing/originals/CKG-44.jpg",
         "web": "chongqing/web/CKG-44.jpg"
-      },
-      {
-        "id": "CKG-45",
-        "title": "CKG-45: Stone Arch Bridge in the Garden",
-        "description": "A woman in white holds a pale parasol as she stands on a stone arch bridge, framed by overhanging trees and reflected in dark still water.",
-        "w": 768,
-        "h": 1024,
-        "uses": [
-          "Web (small)"
-        ],
-        "original": "chongqing/originals/CKG-45.jpg",
-        "web": "chongqing/web/CKG-45.jpg"
-      },
-      {
-        "id": "CKG-46",
-        "title": "CKG-46: Monorail Through the Forest",
-        "description": "A white-and-green monorail curves down a steep, densely wooded hillside, shot from above to show the line of the track.",
-        "w": 768,
-        "h": 1024,
-        "uses": [
-          "Web (small)"
-        ],
-        "original": "chongqing/originals/CKG-46.jpg",
-        "web": "chongqing/web/CKG-46.jpg"
-      },
-      {
-        "id": "CKG-47",
-        "title": "CKG-47: Pavilion and Lotus Pond",
-        "description": "A green-roofed pavilion rises above a stone wall, with two visitors under a pink parasol beside the railing and lotus leaves in the foreground.",
-        "w": 768,
-        "h": 1024,
-        "uses": [
-          "Web (small)"
-        ],
-        "original": "chongqing/originals/CKG-47.jpg",
-        "web": "chongqing/web/CKG-47.jpg"
-      },
-      {
-        "id": "CKG-48",
-        "title": "CKG-48: Garden Tea Terrace",
-        "description": "Locals gather at stone tables beneath a large tree, with a green-and-gold pavilion behind and a stone footbridge in the foreground.",
-        "w": 768,
-        "h": 1024,
-        "uses": [
-          "Web (small)"
-        ],
-        "original": "chongqing/originals/CKG-48.jpg",
-        "web": "chongqing/web/CKG-48.jpg"
-      },
-      {
-        "id": "CKG-49",
-        "title": "CKG-49: Geometric Staircase from Above",
-        "description": "An overhead view of a pale-tiled, angular staircase set into a dark paved plaza, with two pedestrians at the edges framing the scale.",
-        "w": 768,
-        "h": 1024,
-        "uses": [
-          "Web (small)"
-        ],
-        "original": "chongqing/originals/CKG-49.jpg",
-        "web": "chongqing/web/CKG-49.jpg"
       }
     ]
   }
